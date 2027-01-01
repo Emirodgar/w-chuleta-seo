@@ -22,7 +22,7 @@ Cada vez llegan más visitas desde asistentes de IA y, si no las separas, se mez
 
 - **Sí:** las visitas que llegan con un enlace desde un asistente: sesiones, páginas de destino, interacción y conversiones.
 - **No:** la pregunta del usuario, las menciones sin clic ni las veces que una IA cita tu marca sin enviar visita. Para eso necesitas otras herramientas de seguimiento de menciones.
-- **No en GA4, sí en Search Console:** el tráfico de AI Overviews y AI Mode de Google. GA4 no lo separa del resto de la búsqueda, pero Search Console da sus clics, impresiones y CTR en el [informe de IA generativa](https://support.google.com/webmasters/answer/16984139?hl=en){:target="_blank"}. Tienes el detalle en la guía de [Google Search Console](https://chuletaseo.com/google-search-console).
+- **No en GA4, sí en Search Console:** el tráfico de AI Overviews y AI Mode de Google. GA4 no lo separa del resto de la búsqueda, pero Search Console da sus clics, impresiones y CTR en el [informe de IA generativa](https://support.google.com/webmasters/answer/16984139?hl=en){:target="_blank"}. Tienes el detalle en la guía del [informe de IA en Search Console](https://chuletaseo.com/informe-ia-search-console).
 - **La excepción de Reino Unido:** Google añade [`googsrc=ai-uk`](https://developers.google.com/search/docs/monitor-debug/identify-google-search-traffic){:target="_blank"} a la URL cuando un usuario de Reino Unido hace clic desde sus funciones de IA. Si tienes tráfico británico, puedes crear un segmento con ese parámetro. En España no se aplica.
 
 ## Paso 1. El canal AI Assistant que ya trae GA4

@@ -52,6 +52,8 @@ Si no ves el informe, lo habitual es que tu sitio aún no tenga suficientes impr
 
 Los mismos datos están [en la API](https://developers.google.com/search/blog/2026/12/search-console-api-ai-platforms){:target="_blank"} con el parámetro `scope: generativeAi`, desde el 18 de mayo de 2026.
 
+Para interpretarlo y decidir qué mejorar, sigue la guía del [informe de IA en Search Console](https://chuletaseo.com/informe-ia-search-console).
+
 ### Los límites que debes conocer
 
 La página [Acerca de los datos](https://support.google.com/webmasters/answer/96568?hl=en){:target="_blank"} recoge lo que más confunde:

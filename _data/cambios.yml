@@ -10,3 +10,4 @@
 - { fecha: 2027-01-01, guia: seo-local, nombre: "SEO local", cambio: "Cómo elegir categorías en el perfil de empresa y plazo de cuatro días para revisar los cambios sugeridos." }
 - { fecha: 2027-01-01, guia: eliminar-pagina-indexada-google, nombre: "Eliminar páginas indexadas", cambio: "Cuándo ignorar los errores 404. Corregido: no hay que redirigir las páginas borradas a la portada." }
 - { fecha: 2027-01-01, guia: penalizacion-seo, nombre: "Penalización SEO", cambio: "Cómo retirar contenido creado con IA, según John Mueller, de Google." }
+- { fecha: 2027-01-01, guia: informe-ia-search-console, nombre: "Informe de IA en Search Console", cambio: "Guía nueva: qué mide el informe, cómo calcular el peso de la IA en tu tráfico y qué hacer con los datos." }
