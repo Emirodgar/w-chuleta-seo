@@ -1,0 +1,217 @@
+[
+ {
+  "fecha": "2027-01-01",
+  "destacados": [
+   {
+    "titulo": "SEO de comercio electrónico para búsqueda por IA en festivos",
+    "resumen": "Se han analizado más de 10.000 respuestas de IA para entender qué tiendas recomiendan ChatGPT, Gemini y Google en fechas navideñas. El estudio ofrece seis pasos prácticos para adaptar el ecommerce al posicionamiento en IA.",
+    "guia": {
+     "url": "seo-inteligencia-artificial",
+     "titulo": "SEO e inteligencia artificial - Guía de GEO y búsqueda con IA"
+    },
+    "fuentes": [
+     {
+      "fuente": "Semrush",
+      "titulo": "Holiday ecommerce SEO for AI search: Get on AI's gift list",
+      "url": "https://www.semrush.com/blog/holiday-ecommerce-seo-for-ai-search/",
+      "fecha": "2026-12-28"
+     }
+    ]
+   },
+   {
+    "titulo": "Cómo ordena ChatGPT los resultados de búsqueda según OpenAI",
+    "resumen": "OpenAI ha publicado nueva documentación general sobre los criterios para ordenar los resultados de búsqueda en ChatGPT. El artículo aporta claves importantes para la comunidad SEO y GEO.",
+    "guia": {
+     "url": "seo-inteligencia-artificial",
+     "titulo": "SEO e inteligencia artificial - Guía de GEO y búsqueda con IA"
+    },
+    "fuentes": [
+     {
+      "fuente": "10 Blue Links (useo)",
+      "titulo": "Cómo ordena ChatGPT los resultados de búsqueda, según OpenAI",
+      "url": "https://useo.es/ranking-resultados-chatgpt/",
+      "fecha": "2026-12-27"
+     }
+    ]
+   },
+   {
+    "titulo": "Cómo probar los ingresos de la visibilidad en IA más allá de las métricas de vanidad",
+    "resumen": "La visibilidad en la búsqueda por IA debe vincularse a conversiones reales de negocio como llamadas telefónicas. El artículo aborda los retos para atribuir correctamente las ventas que provienen de canales conversacionales.",
+    "guia": {
+     "url": "medir-trafico-ia-ga4",
+     "titulo": "Medir el tráfico de IA en GA4 - Canal AI Assistant y grupo de canales personalizado"
+    },
+    "fuentes": [
+     {
+      "fuente": "Search Engine Journal",
+      "titulo": "AI Visibility Is The New Vanity Metric – How To Prove Revenue Instead via @sejournal, @theshelleywalsh",
+      "url": "https://www.searchenginejournal.com/ai-visibility-is-the-new-vanity-metric-how-to-prove-revenue-instead/601662/",
+      "fecha": "2026-12-29"
+     }
+    ]
+   },
+   {
+    "titulo": "Nuevo algoritmo de descubrimiento de temas de Google para consultas de compras",
+    "resumen": "Google ha desarrollado un nuevo método para categorizar consultas comerciales en el buscador. Ofrece perspectivas sobre cómo la búsqueda con IA interpreta la intención de compra de los usuarios.",
+    "guia": {
+     "url": "algoritmos-google",
+     "titulo": "Cómo funcionan los algoritmos de Google"
+    },
+    "fuentes": [
+     {
+      "fuente": "Search Engine Journal",
+      "titulo": "Google’s New Topic Discovery Algorithm For Classifying Shopping Queries via @sejournal, @martinibuster",
+      "url": "https://www.searchenginejournal.com/googles-new-topic-discovery-algorithm-for-classifying-shopping-queries/603110/",
+      "fecha": "2026-12-28"
+     }
+    ]
+   }
+  ],
+  "resto": [
+   {
+    "fuente": "NichoSEO",
+    "titulo": "[Revisada] Auditoría de GEO: el checklist completo, en orden",
+    "url": "https://nichoseo.com/blog/auditoria-geo-checklist-completo/",
+    "fecha": "2027-01-01"
+   },
+   {
+    "fuente": "NichoSEO",
+    "titulo": "[Revisada] Core Web Vitals: qué son, umbrales y cómo mejorarlos",
+    "url": "https://nichoseo.com/blog/core-web-vitals/",
+    "fecha": "2027-01-01"
+   },
+   {
+    "fuente": "NichoSEO",
+    "titulo": "[Revisada] Crawlers de IA: qué poner en tu robots.txt",
+    "url": "https://nichoseo.com/blog/crawlers-de-ia/",
+    "fecha": "2027-01-01"
+   },
+   {
+    "fuente": "NichoSEO",
+    "titulo": "[Revisada] Los errores más comunes en GEO y cómo detectarlos",
+    "url": "https://nichoseo.com/blog/errores-comunes-en-geo/",
+    "fecha": "2027-01-01"
+   },
+   {
+    "fuente": "NichoSEO",
+    "titulo": "[Revisada] Cómo armar una estrategia de GEO en 90 días",
+    "url": "https://nichoseo.com/blog/estrategia-geo-en-90-dias/",
+    "fecha": "2027-01-01"
+   },
+   {
+    "fuente": "NichoSEO",
+    "titulo": "[Revisada] GEO multimodal: qué lee la IA de tu video y tu podcast",
+    "url": "https://nichoseo.com/blog/geo-multimodal/",
+    "fecha": "2027-01-01"
+   },
+   {
+    "fuente": "NichoSEO",
+    "titulo": "[Revisada] ¿Google penaliza el contenido hecho con IA?",
+    "url": "https://nichoseo.com/blog/google-penaliza-contenido-con-ia/",
+    "fecha": "2027-01-01"
+   },
+   {
+    "fuente": "NichoSEO",
+    "titulo": "[Revisada] Keyword research: cómo hacerlo paso a paso",
+    "url": "https://nichoseo.com/blog/keyword-research/",
+    "fecha": "2027-01-01"
+   },
+   {
+    "fuente": "NichoSEO",
+    "titulo": "[Revisada] Qué es el marcado Schema: para qué sirve",
+    "url": "https://nichoseo.com/blog/marcado-schema/",
+    "fecha": "2027-01-01"
+   },
+   {
+    "fuente": "Search Engine Roundtable",
+    "titulo": "Google's John Mueller On Removing AI Content From Your Web Site",
+    "url": "https://www.seroundtable.com/google-ai-content-removal-42875.html",
+    "fecha": "2026-12-31"
+   },
+   {
+    "fuente": "Search Engine Roundtable",
+    "titulo": "ChatGPT Showing Google's AI Referrer URLs In Search Results",
+    "url": "https://www.seroundtable.com/chatgpt-google-ai-url-42877.html",
+    "fecha": "2026-12-31"
+   },
+   {
+    "fuente": "NichoSEO",
+    "titulo": "[Revisada] Qué es AI Overview: cómo elige las fuentes que cita",
+    "url": "https://nichoseo.com/blog/ai-overview-de-google/",
+    "fecha": "2026-12-31"
+   },
+   {
+    "fuente": "NichoSEO",
+    "titulo": "[Revisada] Qué fuentes usa AI Overview y cómo las elige",
+    "url": "https://nichoseo.com/blog/fuentes-de-ai-overview/",
+    "fecha": "2026-12-31"
+   },
+   {
+    "fuente": "NichoSEO",
+    "titulo": "[Revisada] GEO para negocios locales: ficha, reseñas y voz",
+    "url": "https://nichoseo.com/blog/geo-para-negocios-locales/",
+    "fecha": "2026-12-31"
+   },
+   {
+    "fuente": "NichoSEO",
+    "titulo": "[Revisada] GEO vs SEO: diferencias, qué comparten y qué hacer distinto",
+    "url": "https://nichoseo.com/blog/geo-vs-seo/",
+    "fecha": "2026-12-31"
+   },
+   {
+    "fuente": "NichoSEO",
+    "titulo": "[Revisada] Qué es el GEO (SEO para IA): guía para principiantes",
+    "url": "https://nichoseo.com/blog/que-es-el-geo/",
+    "fecha": "2026-12-31"
+   },
+   {
+    "fuente": "NichoSEO",
+    "titulo": "[Revisada] Cómo ver en GA4 el tráfico que llega desde la IA",
+    "url": "https://nichoseo.com/blog/trafico-de-ia-en-ga4/",
+    "fecha": "2026-12-31"
+   },
+   {
+    "fuente": "NichoSEO",
+    "titulo": "[Revisada] Cuánto tráfico se pierde con AI Overviews: los datos que hay",
+    "url": "https://nichoseo.com/blog/trafico-perdido-con-ai-overviews/",
+    "fecha": "2026-12-31"
+   },
+   {
+    "fuente": "Google Search Central Blog",
+    "titulo": "Thank you, 2026! (With extra confetti and rubber chickens!)",
+    "url": "https://developers.google.com/search/blog/2026/12/thank-you-2026",
+    "fecha": "2026-12-29"
+   },
+   {
+    "fuente": "Moz",
+    "titulo": "How to Make Every Click Count with Search Experience Optimization",
+    "url": "https://moz.com/blog/search-experience-optimization-and-seo",
+    "fecha": "2026-12-29"
+   },
+   {
+    "fuente": "Marie Haynes",
+    "titulo": "How to Recover From a Google Manual Action in 2027 (Major Spam, Scaled Content & Unnatural Links)",
+    "url": "https://www.mariehaynes.com/manual-actions-guide/",
+    "fecha": "2026-12-29"
+   },
+   {
+    "fuente": "Semrush",
+    "titulo": "The 11 best generative engine optimization (GEO) tools of 2027",
+    "url": "https://www.semrush.com/blog/best-generative-engine-optimization-tools/",
+    "fecha": "2026-12-28"
+   },
+   {
+    "fuente": "Growth Memo",
+    "titulo": "6 examples of AEO tactics that work",
+    "url": "https://www.growth-memo.com/p/6-examples-of-aeo-tactics-that-work",
+    "fecha": "2026-12-28"
+   },
+   {
+    "fuente": "SEOpatía",
+    "titulo": "Seopatía #114: Google reconoce que la IA trae menos clics y luego borra el post 🫣",
+    "url": "https://seopatia.estevecastells.com/p/seopatia-114-google-reconoce-menos-clics-ia",
+    "fecha": "2026-12-28"
+   }
+  ]
+ }
+]
