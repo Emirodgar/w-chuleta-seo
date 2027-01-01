@@ -2,6 +2,7 @@
 title: Rastreadores de IA y robots.txt - Qué bots permitir o bloquear (GPTBot, Google-Extended, ClaudeBot)
 description: "Guía de rastreadores de IA: qué hacen GPTBot, OAI-SearchBot, Google-Extended, ClaudeBot, PerplexityBot y otros, qué pasa si los bloqueas y ejemplos de robots.txt listos para copiar."
 date: 19/11/2026
+date_modified: 01/01/2027
 folder: indexacion
 author: Emirodgar
 layout: default_1
@@ -47,11 +48,18 @@ Esta tabla recoge la documentación de cada empresa a noviembre de 2026. Puede c
 
 ## Qué pasa con AI Overviews y AI Mode
 
-Aquí hay una confusión frecuente. **No existe un user-agent de Google para bloquear AI Overviews o AI Mode.** Según la documentación de Google:
+Aquí hay una confusión frecuente. **No existe un user-agent de Google para bloquear AI Overviews o AI Mode.** Lo que sí existe es un [control en Search Console](https://support.google.com/webmasters/answer/16908024?hl=en){:target="_blank"}, disponible para todos los sitios desde el 31 de agosto de 2026. Está en *Ajustes → Search generative AI* y decide si tu web puede aparecer en AI Overviews, AI Mode y las funciones de IA de Discover:
 
-- **No hay requisitos adicionales** para aparecer: la página debe estar indexada y poder mostrarse en Search con un fragmento.
+- **Por defecto estás incluido.** No tienes que hacer nada para aparecer.
+- **Si te excluyes,** tus enlaces y tu contenido dejan de salir en esas funciones y no recibes tráfico de ellas. Suele tardar uno o dos días en aplicarse, aunque puede alargarse.
+- **No afecta al resto de la búsqueda** ni se usa como señal de posicionamiento.
+- **No limita el entrenamiento.** Para eso sigue estando `Google-Extended`.
+
+El resto de las reglas, según la documentación de Google:
+
+- **Requisitos para aparecer:** la página debe estar indexada y poder mostrarse en Search con un fragmento, y el sitio debe estar incluido en el control anterior.
 - **No hace falta crear archivos de texto o marcado nuevo** para IA ni datos estructurados especiales.
-- **Para limitar lo que se muestra** se usan `nosnippet`, `data-nosnippet`, `max-snippet` o `noindex`. Tienes el detalle en la guía de [nosnippet](https://chuletaseo.com/nosnippet).
+- **Para limitar páginas o fragmentos concretos** se usan `nosnippet`, `data-nosnippet`, `max-snippet` o `noindex`. Tienes el detalle en la guía de [nosnippet](https://chuletaseo.com/nosnippet).
 - **Google-Extended no afecta a Search.** Bloquearlo no te saca de AI Overviews ni de AI Mode.
 
 Si bloqueas `Googlebot`, sales de Google Search entero. Para el GEO en Google, lo que importa sigue siendo estar indexado y ser útil. Mira la [Chuleta GEO](https://chuletaseo.com/chuleta-geo) y [SEO e inteligencia artificial](https://chuletaseo.com/seo-inteligencia-artificial).
@@ -179,6 +187,8 @@ Anthropic avisa de que bloquear por IP no es un método fiable para excluirse. L
 
 Un detalle práctico: si usas un cortafuegos o un gestor de bots (por ejemplo, el de tu CDN), esas reglas pueden bloquear a los rastreadores aunque tu robots.txt los permita. Si quieres ser visible para la IA, revisa también esa capa.
 
+> **Si usas Cloudflare:** desde el 15 de enero de 2027 [compartirá con buscadores y servicios de IA](https://blog.cloudflare.com/ai-discovery/){:target="_blank"} qué páginas públicas existen, si cargan, si han cambiado y cuánto interés reciben. No envía su contenido y respeta tus bloqueos. Viene activado en todos los planes. Si no quieres participar, apaga *Share site and page insights* en *Agent Readiness → Overview* antes de esa fecha.
+
 ## Checklist rápida
 
 1. **Decide tu objetivo:** visibilidad en IA, protección del contenido o un punto medio.
@@ -196,7 +206,8 @@ Un detalle práctico: si usas un cortafuegos o un gestor de bots (por ejemplo, e
 - [Rastreadores de Anthropic](https://support.claude.com/en/articles/8896518-anthropic-crawlers){:target="_blank"}
 - [Rastreadores de Perplexity](https://docs.perplexity.ai/docs/resources/perplexity-crawlers){:target="_blank"}
 - [Rastreadores comunes de Google y Google-Extended](https://developers.google.com/crawling/docs/crawlers-fetchers/google-common-crawlers){:target="_blank"}
-- [Funciones de IA y tu web (Google)](https://developers.google.com/search/docs/appearance/ai-features){:target="_blank"}
+- [Control de IA generativa de Search Console](https://support.google.com/webmasters/answer/16908024?hl=en){:target="_blank"}
+- [Guía de optimización para la búsqueda con IA (Google)](https://developers.google.com/search/docs/fundamentals/ai-optimization-guide){:target="_blank"}
 - [Applebot y Applebot-Extended](https://support.apple.com/en-us/119829){:target="_blank"}
 - [CCBot (Common Crawl)](https://commoncrawl.org/ccbot){:target="_blank"}
 - [Glosario SEO y GEO](https://chuletaseo.com/glosario-seo)
@@ -229,7 +240,7 @@ Un detalle práctico: si usas un cortafuegos o un gestor de bots (por ejemplo, e
                   <h5 class="mb-0"> <a href="#" class="collapsed" data-toggle="collapse" data-target="#collapse3" aria-expanded="false" aria-controls="collapse3">¿Cómo controlo si salgo en AI Overviews o en AI Mode?</a> </h5>
                 </div>
                 <div id="collapse3" class="collapse" aria-labelledby="heading3" data-parent="#popularTopics">
-                  <div class="card-body">Con los mismos controles de Search. Google explica que no hay requisitos adicionales: la página debe estar indexada y poder mostrarse con un fragmento. Para limitar lo que se muestra se usan nosnippet, data-nosnippet, max-snippet o noindex, y para el acceso, las reglas de robots.txt para Googlebot.</div>
+                  <div class="card-body">Con el control Search generative AI, en los ajustes de Search Console. Por defecto tu sitio está incluido; si lo excluyes, dejas de salir en esas funciones sin que afecte al resto de la búsqueda. Para limitar solo páginas o fragmentos concretos se usan nosnippet, data-nosnippet, max-snippet o noindex.</div>
                 </div>
               </div>
               <div class="card">

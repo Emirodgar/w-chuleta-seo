@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<!-- Fuente de chuletas/chuleta-geo.pdf y .png. Jekyll no publica esta carpeta.
+     Se exporta con Chrome: PDF en A4 sin cabeceras e imagen a 794x1250. -->
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<title>Chuleta GEO - ChuletaSEO</title>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,700;9..144,800&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+@page { size: A4; margin: 0; }
+* { box-sizing: border-box; margin: 0; padding: 0; }
+html { -webkit-print-color-adjust: exact; print-color-adjust: exact; background: #faf7f0; }
+body { width: 794px; padding: 42px 53px 0; font: 12px/18px Inter, sans-serif; color: #14120f; background: #faf7f0; }
+header { display: flex; justify-content: space-between; border-bottom: 2px solid #14120f; height: 158px; margin-bottom: 22px; }
+.logo, h1, h2 { font-family: Fraunces, serif; font-weight: 800; letter-spacing: -.02em; }
+.logo { font-size: 20px; line-height: 27px; }
+.logo span { background: #14120f; color: #faf7f0; padding: 1px 6px; border-radius: 4px; margin-left: 3px; }
+h1 { font-size: 36px; line-height: 40px; margin: 15px 0 7px; }
+h1 span { background: linear-gradient(#faf7f0 62%, #ffd93d 62%); }
+.sub { font-size: 13.3px; line-height: 20px; color: #4a463e; width: 420px; }
+.rev { font-size: 10px; line-height: 15px; font-weight: 700; letter-spacing: .1em; text-transform: uppercase; text-align: right; }
+.g { display: grid; grid-template-columns: 1fr 1fr; gap: 19px; margin-bottom: 19px; }
+.c { background: #fff; border: 1.3px solid #14120f; border-radius: 13px; padding: 15px 17px; }
+.y { background: #fff1b3; }
+.k { background: #14120f; color: #faf7f0; }
+h2 { font-size: 16px; line-height: 20px; margin-bottom: 7px; font-weight: 700; }
+h2 b { display: inline-block; background: #ffd93d; color: #14120f; border-radius: 99px; font-size: 10.5px; line-height: 13px; padding: 0 6px; margin-right: 5px; vertical-align: 2px; }
+li { list-style: none; position: relative; padding: 3.5px 0 3.5px 21px; border-bottom: 1px dashed #ddd6c6; }
+li:last-child { border: 0; }
+li::before { content: ""; position: absolute; left: 1px; top: 9px; width: 6px; height: 6px; border: 1px solid #14120f; }
+table { width: 100%; border-collapse: collapse; font-size: 10.8px; line-height: 15px; }
+th { text-align: left; border-bottom: 1.3px solid #14120f; padding: 3px 4px; }
+td { border-bottom: 1px dashed #ddd6c6; padding: 3.5px 4px; vertical-align: top; }
+tr:last-child td { border: 0; }
+td:first-child { white-space: nowrap; } th:nth-child(1) { width: 100px; } th:nth-child(2) { width: 306px; }
+mark { background: #ffd93d; font-weight: 700; padding: 1px 3px; }
+footer { border-top: 2px solid #14120f; display: flex; justify-content: space-between; padding-top: 13px; font-size: 10px; line-height: 16px; color: #4a463e; }
+footer b { display: block; font-size: 12px; color: #14120f; }
+footer div:last-child { text-align: right; }
+</style>
+</head>
+<body>
+<header>
+  <div><div class="logo">Chuleta<span>SEO</span></div><h1>Chuleta <span>GEO</span></h1>
+  <p class="sub">Checklist para que tu contenido sea elegido como fuente en AI Overviews, AI Mode y ChatGPT.</p></div>
+  <p class="rev">Revisada<br>enero 2027<br>1 página</p>
+</header>
+<div class="g">
+  <section class="c y"><h2><b>1</b>Lo técnico primero</h2><ul>
+    <li>La página está <strong>indexada</strong> en Google.</li>
+    <li>Es elegible para mostrarse <strong>con snippet</strong> (sin nosnippet ni max-snippet restrictivo).</li>
+    <li>El sitio está <strong>incluido en la IA de Google</strong> (Search Console, Ajustes). Lo está por defecto.</li>
+    <li>Googlebot no está bloqueado en robots.txt <strong>ni en el CDN o hosting</strong>.</li>
+    <li>Responde con código 200.</li>
+    <li>El texto importante está <strong>en formato texto</strong>, no solo en imágenes.</li>
+    <li>Los datos estructurados coinciden con lo que se ve en la página.</li>
+  </ul></section>
+  <section class="c"><h2><b>2</b>Escribe para ser citado</h2><ul>
+    <li>Bloques cortos que <strong>responden por sí solos</strong> a una pregunta.</li>
+    <li>Encabezados en forma de <strong>pregunta real</strong> de tu audiencia.</li>
+    <li>Cubre las <strong>subpreguntas</strong> del tema (query fan-out).</li>
+    <li>Listas, tablas, definiciones y ejemplos concretos.</li>
+    <li>Autoría y marca reconocibles: que se sepa quién firma.</li>
+    <li>Imágenes y vídeo de calidad que apoyen el contenido.</li>
+  </ul></section>
+</div>
+<section class="c" style="margin-bottom:19px"><h2><b>3</b>Rastreadores de IA: a quién dejas entrar</h2>
+<table>
+<tr><th>Rastreador</th><th>Para qué sirve</th><th>Si lo bloqueas</th></tr>
+<tr><td><strong>Googlebot</strong></td><td>Indexación de Google; base de AI Overviews y AI Mode</td><td>Dejas de ser elegible en Search y en sus IA</td></tr>
+<tr><td><strong>Google-Extended</strong></td><td>Control del uso para entrenamiento y otros sistemas de Google</td><td>Limitas ese uso</td></tr>
+<tr><td><strong>OAI-SearchBot</strong></td><td>Búsqueda de ChatGPT</td><td>No sales en sus respuestas de búsqueda</td></tr>
+<tr><td><strong>GPTBot</strong></td><td>Entrenar modelos de OpenAI</td><td>No hay entrenamiento. No afecta a la búsqueda</td></tr>
+<tr><td><strong>ChatGPT-User</strong></td><td>Visitas iniciadas por un usuario</td><td>Según OpenAI, robots.txt puede no aplicarse</td></tr>
+</table></section>
+<div class="g" style="margin-bottom:12px">
+  <section class="c"><h2><b>4</b>Mide</h2><ul>
+    <li><strong>Search Console:</strong> su informe de IA generativa da clics y CTR de AI Overviews y AI Mode.</li>
+    <li><strong>Analítica:</strong> revisa los referidos de ChatGPT, Perplexity y similares.</li>
+    <li><strong>Valor, no solo clics:</strong> mide ventas, registros y consultas.</li>
+  </ul></section>
+  <section class="c k"><h2><b>!</b>Mito</h2>
+    <p>Google indica que <mark>no hace falta ningún marcado ni archivo especial</mark> para aparecer en AI Overviews y AI Mode. Si alguien te lo vende como imprescindible, pide la documentación oficial.</p>
+  </section>
+</div>
+<footer><div><b>chuletaseo.com/chuleta-geo</b>Basada en la documentación de Google Search Central y de OpenAI.</div><div><b>Newsletter SEO cada jueves</b>newsletter.chuletaseo.com</div></footer>
+</body>
+</html>

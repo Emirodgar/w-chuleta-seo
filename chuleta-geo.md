@@ -2,6 +2,7 @@
 title: Chuleta GEO - Checklist gratuito para ser fuente en la búsqueda con IA
 description: "Descarga la Chuleta GEO: una página en PDF con el checklist para que tu contenido sea elegido en AI Overviews, AI Mode y ChatGPT."
 date: 19/11/2026
+date_modified: 01/01/2027
 folder: contenidos
 author: Emirodgar
 layout: default_1
@@ -33,4 +34,4 @@ Para quien trabaja en SEO y quiere un resumen imprimible para revisar una web, o
 
 La chuleta es el resumen. El razonamiento detrás de cada punto, con las fuentes oficiales, está en la guía de [SEO e inteligencia artificial](https://chuletaseo.com/seo-inteligencia-artificial).
 
-La información de la chuleta está revisada en noviembre de 2026. Las políticas de los buscadores cambian, y las novedades las cuento cada semana en la newsletter.
+La información de la chuleta está revisada en enero de 2027. Las políticas de los buscadores cambian, y las novedades las cuento cada semana en la newsletter.

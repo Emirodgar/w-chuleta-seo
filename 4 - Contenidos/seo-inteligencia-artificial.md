@@ -2,7 +2,7 @@
 title: SEO e inteligencia artificial - Guía de GEO y búsqueda con IA
 description: "Cómo funciona la búsqueda con IA (AI Overviews, AI Mode y ChatGPT) y qué hacer para que tu contenido sea elegido como fuente: GEO paso a paso."
 date: 09/02/2023
-date_modified: 19/11/2026
+date_modified: 01/01/2027
 folder: contenidos
 author: Emirodgar
 layout: default_1
@@ -15,7 +15,7 @@ La búsqueda con IA no sustituye al SEO, pero cambia lo que significa "salir en 
 
 <p><a class="btn btn-primary btn-sm" href="https://chuletaseo.com/chuleta-geo">Descarga la Chuleta GEO en PDF (1 página)</a></p>
 
-> Esta guía se escribió en febrero de 2023, cuando solo existían ChatGPT y Bard. La he rehecho en noviembre de 2026 con lo que Google y OpenAI documentan hoy. Cuando algo es opinión mía y no documentación oficial, lo digo.
+> Esta guía se escribió en febrero de 2023, cuando solo existían ChatGPT y Bard. La rehíce en noviembre de 2026 con lo que Google y OpenAI documentan, y la revisé en enero de 2027. Cuando algo es opinión mía y no documentación oficial, lo digo.
 
 ## Qué es la búsqueda con IA
 
@@ -33,10 +33,16 @@ Dos conceptos útiles: **GEO** es optimizar para que te citen estos sistemas y *
 Google lo documenta así para AI Overviews y AI Mode:
 
 1. **Query fan-out.** Ante una consulta, el sistema lanza varias búsquedas relacionadas (subpreguntas) para reunir un conjunto más amplio de fuentes. Por eso una página puede aparecer citada por una pregunta que no era su palabra clave principal.
-2. **Requisitos técnicos mínimos.** Para ser fuente, la página debe estar **indexada** y ser **elegible para mostrarse con snippet** en Google. No hay más requisitos, pero cumplirlos no garantiza que te muestren.
+2. **Requisitos técnicos mínimos.** Para ser fuente, la página debe estar **indexada** y ser **elegible para mostrarse con snippet** en Google. Además, el sitio debe estar incluido en las funciones de IA desde Search Console, que es la opción por defecto. Cumplirlo no garantiza que te muestren.
 3. **Sin marcado especial.** Google indica que no hace falta ningún marcado ni archivo específico para aparecer en estas experiencias.
 
-Con ChatGPT ocurre algo parecido: para salir en sus respuestas de búsqueda, su rastreador de búsqueda tiene que poder acceder a tu web (lo detallamos más abajo).
+Con ChatGPT ocurre algo parecido: para salir en sus respuestas de búsqueda, su rastreador de búsqueda tiene que poder acceder a tu web (lo detallamos más abajo). También puede convertir una pregunta en varias búsquedas. OpenAI [cita tres factores](https://help.openai.com/en/articles/20001763-chatgpt-search-recommendation-ranking-and-personalization) que influyen en el orden de los resultados:
+
+- **Relevancia:** cuánto se ajusta la página al tema de la búsqueda.
+- **Actualidad:** pesa más en temas que cambian, como los retrasos de trenes o unos resultados electorales.
+- **Intención:** si la página resuelve lo que la persona quiere hacer. Para "cómo renovar el pasaporte" encaja una guía; para "dónde solicitarlo", el formulario.
+
+OpenAI reconoce además que puede usar otros proveedores de búsqueda, y que su orden puede influir en el panel de fuentes.
 
 ## Qué hacer para que te elijan
 
@@ -53,7 +59,7 @@ Los fundamentos oficiales son los de siempre. Encima de ellos, estas son las pr�
 
 ### Cómo escribir para ser citado (mi criterio)
 
-- **Secciones modulares.** Bloques cortos que responden por sí solos a una pregunta concreta, sin perder el hilo de toda la página.
+- **Secciones modulares.** Bloques que responden por sí solos a una pregunta concreta, sin perder el hilo de toda la página. Hazlo porque ayuda a quien lee: Google [aclara](https://developers.google.com/search/docs/fundamentals/ai-optimization-guide) que no hace falta trocear el contenido para su IA.
 - **Encabezados en forma de pregunta**, con las preguntas reales de tu audiencia.
 - **Cubrir intenciones relacionadas.** Si el fan-out genera subpreguntas, tu contenido debería responder también a las variantes del tema.
 - **Estructura clara:** listas, tablas, definiciones y ejemplos concretos.
@@ -93,7 +99,7 @@ Revisa también tu CDN y tu firewall. Algunos servicios bloquean bots de IA por 
 
 ## Cómo medirlo
 
-- **Search Console:** las impresiones y clics de AI Overviews y AI Mode se cuentan dentro del informe de rendimiento, en la búsqueda "Web". No hay un filtro separado, así que no puedes aislar su tráfico solo con esa herramienta.
+- **Search Console:** el [informe de IA generativa](https://support.google.com/webmasters/answer/16984139?hl=en) muestra los clics, las impresiones y el CTR de AI Overviews y AI Mode, por página, país y dispositivo. No da consultas individuales ni posición media. Te explico cómo leerlo en la guía de [Google Search Console](https://chuletaseo.com/google-search-console).
 - **Analítica:** revisa los referidos de ChatGPT, Perplexity y similares para ver cuánta visita llega desde ahí.
 - **Valor, no solo clics:** Google recomienda evaluar conversiones (ventas, registros, consultas) y no solo visitas, porque el tráfico que llega desde estas respuestas suele ser más cualificado.
 
@@ -105,6 +111,8 @@ En la newsletter he explicado cómo [analizar el tráfico de IA que llega a tu w
 - `Febrero 2023` - Bing integra ChatGPT en su buscador y Google anuncia Bard.
 - `Mayo 2025` - Google publica sus recomendaciones oficiales para tener éxito en AI Overviews y AI Mode.
 - `Junio 2025` - Publico en la newsletter la guía para posicionar en AI Mode.
+- `Agosto 2026` - Google ofrece a todos los sitios un control para excluirse de sus funciones de IA.
+- `Diciembre 2026` - Search Console añade los clics y el CTR de AI Overviews y AI Mode.
 
 ## Preguntas frecuentes
 
@@ -118,7 +126,7 @@ En la newsletter he explicado cómo [analizar el tráfico de IA que llega a tu w
 
 ## Recursos
 
-- [Funciones de IA y tu sitio web (documentación de Google)](https://developers.google.com/search/docs/appearance/ai-features)
+- [Guía de optimización para la búsqueda con IA (documentación de Google)](https://developers.google.com/search/docs/fundamentals/ai-optimization-guide)
 - [Cómo tener éxito en la búsqueda con IA (blog de Google Search Central, mayo de 2025)](https://developers.google.com/search/blog/2025/05/succeeding-in-ai-search)
 - [Rastreadores de OpenAI: OAI-SearchBot, GPTBot y ChatGPT-User](https://developers.openai.com/api/docs/bots)
 - [Postura oficial de Google sobre contenido generado con IA](https://developers.google.com/search/blog/2023/02/google-search-and-ai-content)

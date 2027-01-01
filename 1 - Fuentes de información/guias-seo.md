@@ -21,7 +21,7 @@ A mayores, existen otras guías SEO oficiales que detallan el funcionamiento de 
 
 - [Cómo funciona la búsqueda de Google](https://developers.google.com/search/docs/fundamentals/how-search-works?hl=es). Ideal para disponer de una idea base alineada con las directrices de uso de Google.
 - [Aspectos básicos de la Búsqueda de Google (Search Essentials, antes Directrices para webmasters)](https://developers.google.com/search/docs/essentials?hl=es) para disponer de una página adecuada a su robot de búsqueda y evitar penalizaciones.
-- [Políticas de spam de Google](https://developers.google.com/search/docs/essentials/spam-policies?hl=es) y [funciones de IA (AI Overviews y AI Mode) y tu sitio web](https://developers.google.com/search/docs/appearance/ai-features?hl=es).
+- [Políticas de spam de Google](https://developers.google.com/search/docs/essentials/spam-policies?hl=es) y [funciones de IA (AI Overviews y AI Mode) y tu sitio web](https://developers.google.com/search/docs/fundamentals/ai-optimization-guide?hl=es).
 
 ## Guías de Google Search Console
 

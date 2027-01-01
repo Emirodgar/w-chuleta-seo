@@ -2,7 +2,7 @@
 title: Actualizaciones de Google Search - Cronología de core updates y spam updates
 description: "Cronología de las actualizaciones de ranking de Google desde 2021 hasta hoy: core, spam, contenido útil, reseñas y Discover, con fechas, duración y qué hacer si cambia tu tráfico."
 date: 21/03/2022
-date_modified: 19/11/2026
+date_modified: 01/01/2027
 folder: fuentes-informacion
 author: Emirodgar
 layout: default_1
@@ -10,23 +10,27 @@ permalink: actualizacion-core
 
 ---
 
-Cronología de las actualizaciones de ranking de Google Search, tal y como las registra el [panel oficial de estado de Búsqueda de Google](https://status.search.google.com/), desde diciembre de 2021 hasta hoy. Revisada el 19 de noviembre de 2026.
+Cronología de las actualizaciones de ranking de Google Search, tal y como las registra el [panel oficial de estado de Búsqueda de Google](https://status.search.google.com/), desde diciembre de 2021 hasta hoy. Revisada el 1 de enero de 2027.
 {:.lead}
 
-> **Última actualización registrada:** la **core update de noviembre de 2026**, que empezó el 10 de noviembre. A fecha de esta revisión el panel no publica su duración, así que no sé si ha terminado. Antes de analizar tu tráfico, confirma en el panel que ya ha cerrado.
+> **Última actualización completada:** la **core update de diciembre de 2026**, del 24 de noviembre al 18 de diciembre.
+>
+> **Próxima:** Google ha [preanunciado una core update para enero de 2027](https://status.search.google.com/incidents/fU879N8NogSGvAqh2dqp). Dice que mejora cómo evalúa el contenido, incluida su actualidad, sobre todo en preguntas largas y complejas. El panel la muestra con fecha del 16 de diciembre, que es la del anuncio, no la del despliegue.
 
 1. Índice
 {:toc}
 
 ## Resumen de 2026
 
-Hasta el 10 de noviembre de 2026 el panel registra **8 actualizaciones: 3 core, 4 spam y 1 de Discover**. Más abajo tienes la cronología completa.
+En 2026 el panel registra **10 actualizaciones: 4 core, 5 spam y 1 de Discover**, sin contar la preanunciada para enero. Más abajo tienes la cronología completa.
 
 <div class="table-responsive" markdown="1">
 
 | Actualización | Tipo | Inicio | Duración |
 |---|---|---|---|
-| Core update de noviembre de 2026 | Core | 10 nov 2026 | Sin duración publicada |
+| Spam update de diciembre de 2026 | Spam | 8 dic 2026 | 1 d 4 h |
+| Core update de diciembre de 2026 | Core | 24 nov 2026 | 23 d 19 h |
+| Core update de noviembre de 2026 | Core | 10 nov 2026 | 13 d 20 h |
 | Spam update de septiembre de 2026 | Spam | 24 sep 2026 | 13 d 16 h |
 | Spam update de agosto de 2026 | Spam | 18 ago 2026 | 2 d 16 h |
 | Spam update de junio de 2026 | Spam | 24 jun 2026 | 2 d 1 h |
@@ -121,9 +125,9 @@ El panel oficial recoge actualizaciones desde diciembre de 2021. Muestra la fech
 
 ## Cuánto dura una core update
 
-Mucho más de lo que se solía pensar. Las seis core updates completadas entre diciembre de 2024 y mayo de 2026 duraron entre **6 d 4 h y 18 d 2 h**, y la de marzo de 2024 llegó a 45 días. Por eso la idea de que "se despliegan en una semana" ya no encaja con los datos recientes.
+Mucho más de lo que se solía pensar. Las ocho core updates completadas entre diciembre de 2024 y diciembre de 2026 duraron entre **6 d 4 h y 23 d 19 h**, y la de marzo de 2024 llegó a 45 días. Por eso la idea de que "se despliegan en una semana" ya no encaja con los datos recientes.
 
-Y en cuanto a la frecuencia, el panel registra 4 core updates en 2024, 3 en 2025 y 3 en lo que va de 2026.
+Y en cuanto a la frecuencia, el panel registra 4 core updates en 2024, 3 en 2025 y 4 en 2026.
 
 ## Qué hacer si tu tráfico cambia
 
@@ -161,9 +165,9 @@ Dos matices que conviene recordar:
 
 ## Preguntas frecuentes
 
-**¿Cuántas core updates hace Google al año?** Google dice que varias veces al año. El panel registra 4 en 2024, 3 en 2025 y 3 hasta el 10 de noviembre de 2026.
+**¿Cuántas core updates hace Google al año?** Google dice que varias veces al año. El panel registra 4 en 2024, 3 en 2025 y 4 en 2026.
 
-**¿Cuánto dura una core update?** Las seis completadas entre diciembre de 2024 y mayo de 2026 duraron entre 6 d 4 h y 18 d 2 h. La de marzo de 2024 duró 45 días.
+**¿Cuánto dura una core update?** Las ocho completadas entre diciembre de 2024 y diciembre de 2026 duraron entre 6 d 4 h y 23 d 19 h. La de marzo de 2024 duró 45 días.
 
 **¿Qué hago si mi tráfico cae tras una core update?** Espera a que termine y al menos una semana más, compara en Search Console la semana posterior con una anterior y revisa tus páginas principales. No hay un arreglo rápido: Google recomienda mejorar el contenido de forma significativa.
 
@@ -179,7 +183,7 @@ Dos matices que conviene recordar:
       "name": "¿Cuántas core updates hace Google al año?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Google dice que varias veces al año. El panel de estado registra 4 en 2024, 3 en 2025 y 3 hasta el 10 de noviembre de 2026."
+        "text": "Google dice que varias veces al año. El panel de estado registra 4 en 2024, 3 en 2025 y 4 en 2026."
       }
     },
     {
@@ -187,7 +191,7 @@ Dos matices que conviene recordar:
       "name": "¿Cuánto dura una core update?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Las seis completadas entre diciembre de 2024 y mayo de 2026 duraron entre 6 d 4 h y 18 d 2 h. La de marzo de 2024 duró 45 días."
+        "text": "Las ocho completadas entre diciembre de 2024 y diciembre de 2026 duraron entre 6 d 4 h y 23 d 19 h. La de marzo de 2024 duró 45 días."
       }
     },
     {

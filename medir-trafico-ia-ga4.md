@@ -2,6 +2,7 @@
 title: Medir el tráfico de IA en GA4 - Canal AI Assistant y grupo de canales personalizado
 description: "Cómo ver en Google Analytics 4 las visitas que llegan desde ChatGPT, Gemini, Perplexity o Claude: el canal AI Assistant, un grupo de canales personalizado con regex, límites y qué mirar."
 date: 19/11/2026
+date_modified: 01/01/2027
 folder: informes
 author: Emirodgar
 layout: default_1
@@ -21,7 +22,8 @@ Cada vez llegan más visitas desde asistentes de IA y, si no las separas, se mez
 
 - **Sí:** las visitas que llegan con un enlace desde un asistente: sesiones, páginas de destino, interacción y conversiones.
 - **No:** la pregunta del usuario, las menciones sin clic ni las veces que una IA cita tu marca sin enviar visita. Para eso necesitas otras herramientas de seguimiento de menciones.
-- **No separable:** el tráfico de AI Overviews y AI Mode de Google. Según [Google](https://developers.google.com/search/docs/appearance/ai-features){:target="_blank"}, se incluye en el tráfico de búsqueda de Search Console, en el tipo Web, sin separarlo.
+- **No en GA4, sí en Search Console:** el tráfico de AI Overviews y AI Mode de Google. GA4 no lo separa del resto de la búsqueda, pero Search Console da sus clics, impresiones y CTR en el [informe de IA generativa](https://support.google.com/webmasters/answer/16984139?hl=en){:target="_blank"}. Tienes el detalle en la guía de [Google Search Console](https://chuletaseo.com/google-search-console).
+- **La excepción de Reino Unido:** Google añade [`googsrc=ai-uk`](https://developers.google.com/search/docs/monitor-debug/identify-google-search-traffic){:target="_blank"} a la URL cuando un usuario de Reino Unido hace clic desde sus funciones de IA. Si tienes tráfico británico, puedes crear un segmento con ese parámetro. En España no se aplica.
 
 ## Paso 1. El canal AI Assistant que ya trae GA4
 
@@ -93,7 +95,8 @@ Si no quieres montarlo a mano, el [dashboard de tráfico de IA](https://chuletas
 - [Analizar el tráfico de IA que llega a nuestro sitio (newsletter)](https://newsletter.chuletaseo.com/p/analizar-el-trafico-de-ia-que-llega){:target="_blank"}
 - [Canales predeterminados de GA4](https://support.google.com/analytics/answer/9756891?hl=en){:target="_blank"}
 - [Grupos de canales personalizados en GA4](https://support.google.com/analytics/answer/13051316?hl=en){:target="_blank"}
-- [Funciones de IA y tu sitio web (Google)](https://developers.google.com/search/docs/appearance/ai-features){:target="_blank"}
+- [Informe de rendimiento en IA generativa de Search Console](https://support.google.com/webmasters/answer/16984139?hl=en){:target="_blank"}
+- [Identificar el tráfico de Google Search en tu analítica](https://developers.google.com/search/docs/monitor-debug/identify-google-search-traffic){:target="_blank"}
 - [Publishers and Developers FAQ (OpenAI)](https://help.openai.com/en/articles/12627856){:target="_blank"}
 - [Dashboards SEO gratuitos](https://chuletaseo.com/dashboards-seo-gratuitos)
 - [Chuleta GEO](https://chuletaseo.com/chuleta-geo)
@@ -112,7 +115,7 @@ Si no quieres montarlo a mano, el [dashboard de tráfico de IA](https://chuletas
                   <h5 class="mb-0"> <a href="#" class="collapsed" data-toggle="collapse" data-target="#collapse1" aria-expanded="false" aria-controls="collapse1">¿GA4 separa el tráfico de AI Overviews y AI Mode?</a> </h5>
                 </div>
                 <div id="collapse1" class="collapse" aria-labelledby="heading1" data-parent="#popularTopics">
-                  <div class="card-body">No de forma documentada. Según Google, el tráfico de AI Overviews y AI Mode se incluye en el tráfico de búsqueda de Search Console, dentro del tipo Web. Y la definición del canal AI Assistant de GA4 excluye expresamente AI Overviews y AI Mode. No hay forma oficial de aislarlo.</div>
+                  <div class="card-body">No. La definición del canal AI Assistant de GA4 excluye expresamente AI Overviews y AI Mode. Para verlo por separado, usa el informe de IA generativa de Search Console, que muestra clics, impresiones y CTR. La única excepción en GA4 son los clics desde Reino Unido, que llevan el parámetro googsrc=ai-uk en la URL.</div>
                 </div>
               </div>
               <div class="card">

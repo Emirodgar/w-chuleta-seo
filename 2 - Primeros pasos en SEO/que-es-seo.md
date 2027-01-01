@@ -17,7 +17,7 @@ El [objetivo del SEO](https://chuletaseo.com/objetivos-seo) es hacer que un siti
 
 El SEO es una [estrategia](https://chuletaseo.com/estrategia-seo) a largo plazo y requiere una planificación cuidadosa y un esfuerzo continuo para mantener la relevancia y el posicionamiento del sitio web en los resultados de búsqueda.
 
-Hoy esa visibilidad incluye también las respuestas generadas con inteligencia artificial en el propio buscador, como AI Overviews y AI Mode en Google. Para aparecer como enlace en ellas, Google indica que la página debe estar indexada y poder mostrarse con snippet, sin requisitos técnicos adicionales. Más detalle en [SEO e inteligencia artificial](https://chuletaseo.com/seo-inteligencia-artificial) y en la [Chuleta GEO](https://chuletaseo.com/chuleta-geo); los términos que no domines los tienes en el [glosario SEO](https://chuletaseo.com/glosario-seo).
+Hoy esa visibilidad incluye también las respuestas generadas con inteligencia artificial en el propio buscador, como AI Overviews y AI Mode en Google. Para aparecer como enlace en ellas, Google indica que la página debe estar indexada y poder mostrarse con snippet, y que el sitio debe estar incluido en sus funciones de IA, como ocurre por defecto. Más detalle en [SEO e inteligencia artificial](https://chuletaseo.com/seo-inteligencia-artificial) y en la [Chuleta GEO](https://chuletaseo.com/chuleta-geo); los términos que no domines los tienes en el [glosario SEO](https://chuletaseo.com/glosario-seo).
 
 
 <section id="cs_recursos"></section>

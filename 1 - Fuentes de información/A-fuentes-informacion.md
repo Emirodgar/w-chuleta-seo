@@ -21,7 +21,7 @@ La información es poder. Estar al día de todas las novedades en la evolución 
 - [Perfiles oficiales de Google](https://chuletaseo.com/perfiles-oficiales-google)
 - [Calendario de eventos de Google Search Central](https://developers.google.com/search/events)
 - [Eventos SEO](https://chuletaseo.com/eventos-seo)
-- [Qué dice Google sobre AI Overviews y AI Mode](https://developers.google.com/search/docs/appearance/ai-features?hl=es)
+- [Qué dice Google sobre AI Overviews y AI Mode](https://developers.google.com/search/docs/fundamentals/ai-optimization-guide?hl=es)
 
 
 ## Cómo empezar en SEO

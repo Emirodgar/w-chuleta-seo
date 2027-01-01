@@ -2,6 +2,7 @@
 title: Google Search Console - Guía práctica para SEO (rendimiento, indexación e inspección)
 description: "Cómo usar Google Search Console: tipos de propiedad, informe de rendimiento y sus límites, indexación de páginas, inspección de URL, sitemaps y exportación a BigQuery. Con rutina de revisión."
 date: 19/11/2026
+date_modified: 01/01/2027
 folder: informes
 author: Emirodgar
 layout: default_1
@@ -39,7 +40,17 @@ Es el informe que más se usa. Según la [ayuda de Google](https://support.googl
 
 **Dimensiones:** consultas, páginas, países, dispositivos, apariencia en el buscador y fechas. **Tipos de búsqueda:** web, web multimodal, imagen, vídeo y noticias.
 
-Sobre las funciones de IA, Google indica que [AI Overviews y AI Mode se incluyen en el tráfico de Search Console](https://developers.google.com/search/docs/appearance/ai-features){:target="_blank"}, dentro del tipo Web, sin separarlas.
+### Informe de IA generativa
+
+Search Console tiene un [informe de rendimiento en IA generativa](https://support.google.com/webmasters/answer/16984139?hl=en){:target="_blank"} que separa AI Overviews y AI Mode del resto de la búsqueda. Discover tiene el suyo. Desde el [1 de diciembre de 2026](https://developers.google.com/search/blog/2026/12/search-generative-ai-insights){:target="_blank"} muestra:
+
+- **Métricas:** clics, impresiones y CTR. No incluye posición media.
+- **Dimensiones:** páginas, países, dispositivos y fechas.
+- **Consultas:** no se ven una a una. El informe Insights las agrupa por tema e indica en qué porcentaje de respuestas de IA apareces. Esta parte se está desplegando de forma gradual.
+
+Si no ves el informe, lo habitual es que tu sitio aún no tenga suficientes impresiones en esas funciones, o que esté excluido de ellas. Lo explico en la guía de [rastreadores de IA](https://chuletaseo.com/rastreadores-ia-robots-txt).
+
+Los mismos datos están [en la API](https://developers.google.com/search/blog/2026/12/search-console-api-ai-platforms){:target="_blank"} con el parámetro `scope: generativeAi`, desde el 18 de mayo de 2026.
 
 ### Los límites que debes conocer
 
@@ -132,6 +143,7 @@ Actívala cuanto antes: cada día sin exportar es un día de histórico que no r
 ## Recursos
 
 - [Informe de rendimiento (ayuda de Google)](https://support.google.com/webmasters/answer/7576553?hl=en){:target="_blank"}
+- [Informe de rendimiento en IA generativa](https://support.google.com/webmasters/answer/16984139?hl=en){:target="_blank"}
 - [Acerca de los datos de Search Console](https://support.google.com/webmasters/answer/96568?hl=en){:target="_blank"}
 - [Informe de indexación de páginas](https://support.google.com/webmasters/answer/7440203?hl=en){:target="_blank"}
 - [Herramienta de inspección de URL](https://support.google.com/webmasters/answer/9012289?hl=en){:target="_blank"}
