@@ -1,0 +1,7 @@
+# Qué ha cambiado en cada guía. Se añade una línea al aplicar una propuesta del radar; sale en /radar.
+- { fecha: 2027-01-01, guia: google-search-console, nombre: "Google Search Console", cambio: "Nuevo apartado: el informe de IA generativa ya da clics, impresiones y CTR de AI Overviews y AI Mode." }
+- { fecha: 2027-01-01, guia: medir-trafico-ia-ga4, nombre: "Medir el tráfico de IA en GA4", cambio: "GA4 no separa el tráfico de AI Overviews y AI Mode, pero Search Console sí. Se añade el parámetro googsrc=ai-uk de Reino Unido." }
+- { fecha: 2027-01-01, guia: rastreadores-ia-robots-txt, nombre: "Rastreadores de IA y robots.txt", cambio: "Control de Search Console para excluirte de la IA de Google, y aviso del cambio de Cloudflare del 15 de enero." }
+- { fecha: 2027-01-01, guia: seo-inteligencia-artificial, nombre: "SEO e inteligencia artificial", cambio: "Requisitos y medición corregidos. Se añaden los factores que OpenAI cita para ordenar resultados." }
+- { fecha: 2027-01-01, guia: actualizacion-core, nombre: "Actualizaciones de Google", cambio: "Core y spam updates de diciembre de 2026, y la core update preanunciada para enero de 2027." }
+- { fecha: 2027-01-01, guia: chuleta-geo, nombre: "Chuleta GEO (PDF)", cambio: "Medición en Search Console corregida y nuevo requisito de estar incluido en la IA de Google." }

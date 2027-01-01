@@ -36,7 +36,7 @@ jobs:
       - name: Leer fuentes y analizar
         env:
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
-        run: python _radar/analizar.py --estado estado/vistas.json --salida propuesta.md
+        run: python -u _radar/analizar.py --estado estado/vistas.json --salida propuesta.md
 
       - name: Abrir incidencia con las propuestas
         if: hashFiles('propuesta.md') != ''
