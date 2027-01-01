@@ -3,6 +3,57 @@
   "fecha": "2027-01-01",
   "destacados": [
    {
+    "titulo": "Los agentes de IA priorizan las páginas de políticas en tiendas online",
+    "resumen": "Según datos de tráfico de Peec AI analizados por Metehan Yeşilyurt, los agentes de IA activados por usuarios dedican un 0,97 % de su atención a páginas de políticas de tiendas frente al 0,11 % de los rastreadores habituales (8,9 veces más). El estudio sugiere optimizar las páginas de reembolsos, envíos y garantías ante el consumo de estos agentes.",
+    "guia": {
+     "url": "seo-compras-ia",
+     "titulo": "SEO para compras con IA - Cómo aparecer en ChatGPT y Google"
+    },
+    "fuentes": [
+     {
+      "fuente": "Metehan Yeşilyurt",
+      "titulo": "AI agents now read your boring pages. Most stores are not ready.",
+      "url": "https://metehan.ai/blog/ai-agents-read-policy-pages/",
+      "fecha": "2026-12-28"
+     }
+    ]
+   },
+   {
+    "titulo": "Análisis de cambios en el top 100K de dominios de Common Crawl",
+    "resumen": "Un análisis de Metehan Yeşilyurt que compara los grafos web de julio y diciembre de 2026 revela que la mitad de los 100.000 principales dominios de Common Crawl cambiaron en cinco meses. El autor examina las discrepancias entre PageRank y la centralidad armónica, además de las consecuencias de bloquear a CCBot.",
+    "guia": {
+     "url": "rastreadores-ia-robots-txt",
+     "titulo": "Rastreadores de IA y robots.txt - Qué bots permitir o bloquear (GPTBot, Google-Extended, ClaudeBot)"
+    },
+    "fuentes": [
+     {
+      "fuente": "Metehan Yeşilyurt",
+      "titulo": "Half of Common Crawl's top 100K domains changed in five months",
+      "url": "https://metehan.ai/blog/half-of-common-crawls-top-100k-domains-changed-in-five-months/",
+      "fecha": "2026-12-31"
+     }
+    ]
+   }
+  ],
+  "resto": [
+   {
+    "fuente": "Product-led SEO",
+    "titulo": "SEO and AI predictions for 2027",
+    "url": "https://www.productledseo.com/p/seo-and-ai-predictions-for-2027",
+    "fecha": "2026-12-31"
+   },
+   {
+    "fuente": "#SEOForLunch",
+    "titulo": "YOU own your career, NOT your employer",
+    "url": "https://www.seoforlunch.com/p/your-career-your-money",
+    "fecha": "2026-12-29"
+   }
+  ]
+ },
+ {
+  "fecha": "2027-01-01",
+  "destacados": [
+   {
     "titulo": "SEO de comercio electrónico para búsqueda por IA en festivos",
     "resumen": "Se han analizado más de 10.000 respuestas de IA para entender qué tiendas recomiendan ChatGPT, Gemini y Google en fechas navideñas. El estudio ofrece seis pasos prácticos para adaptar el ecommerce al posicionamiento en IA.",
     "guia": {
