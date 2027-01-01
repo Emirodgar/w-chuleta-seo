@@ -22,7 +22,7 @@ from bs4 import BeautifulSoup
 SERVIDOR = os.environ.get("RADAR_IMAP", "imap.gmail.com")
 MAX_MENSAJES = 200
 # Altas, bienvenidas y avisos de cuenta: no son novedades y pueden llevar códigos o enlaces de acceso.
-TRAMITE = re.compile(r"confirm|verif|welcome|bienvenid|activa|suscripci|subscri|c[oó]digo|\bcode\b|sign.?in|log.?in|password|contrase", re.I)
+TRAMITE = re.compile(r"confirm|verif|welcome|bienvenid|activa|suscripci|subscri|c[oó]digo|\bcode\b|sign.?in|log.?in|password|contrase|on the list|thanks for|gracias por", re.I)
 
 
 def conectar():
@@ -98,12 +98,15 @@ def leer_correo(fuentes, dias):
                 titulo = limpiar(str(msj.get("Subject", "")))
                 if not f or not titulo or TRAMITE.search(titulo):
                     continue
+                fecha = parsedate_to_datetime(str(msj["Date"])).strftime("%Y-%m-%d")
+                if fecha < str(f.get("desde", "")):
+                    continue
                 if not autentico(msj):
                     sin_firma.add(f["nombre"])
                     continue
                 texto, crudo = cuerpo(msj)
                 novedades.append({
-                    "fecha": parsedate_to_datetime(str(msj["Date"])).strftime("%Y-%m-%d"), "fuente": f["nombre"], "tipo": f["tipo"],
+                    "fecha": fecha, "fuente": f["nombre"], "tipo": f["tipo"],
                     "titulo": titulo, "url": enlace_publico(crudo, f["web"]), "guias": [],
                     "_resumen": limpiar(texto)[:15000], "_correo": True})
         finally:
