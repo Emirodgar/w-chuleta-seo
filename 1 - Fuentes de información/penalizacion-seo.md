@@ -2,7 +2,7 @@
 title: Penalización SEO
 description: ¿Qué tipos de penalización existen y cómo podemos evitarlas?
 date: 06/03/2023
-date_modified: 19/11/2026
+date_modified: 01/01/2027
 folder: fuentes-informacion
 author: Emirodgar
 layout: default_1
@@ -39,6 +39,10 @@ Es importante tener en cuenta que las penalizaciones SEO pueden ser perjudiciale
 Dentro de Google, hay dos tipos de penalizaciones:
 
 1. **Penalización manual**: Una penalización manual se produce cuando un revisor humano de Google encuentra que tu sitio web está violando las directrices de calidad de Google y decide penalizarlo. Esto puede ser el resultado de prácticas como construcción de enlaces artificiales, contenido duplicado o spam de palabras clave. Google la notifica en el [informe de acciones manuales](https://support.google.com/webmasters/answer/9044175?hl=es){:target="_blank"} de Search Console y se puede solicitar su revisión una vez corregido el problema.
+
+   Uno de los avisos más graves es el de problemas graves de spam (`Major spam problems`, antes `Pure spam`). Según Google, indica técnicas agresivas como el abuso de contenido a escala, el cloaking u otras infracciones repetidas o muy graves de sus políticas.
+
+   Google no dice cuántas páginas hay que limpiar cuando el problema es el contenido a escala. La consultora Marie Haynes cuenta que, en casi todas las recuperaciones en las que ha trabajado, hubo que eliminar (404 o 410) o poner en `noindex` [entre el 70 % y más del 90 % de las páginas creadas en masa](https://www.mariehaynes.com/manual-actions-guide/){:target="_blank"}. Es su experiencia con clientes, no un umbral oficial.
 
 2. **Penalización automática o algorítmica**: Una penalización algorítmica es cuando el algoritmo de Google detecta que tu sitio web no cumple con sus directrices de calidad y te penaliza automáticamente. Esto puede deberse a una variedad de factores, como el uso excesivo de palabras clave, contenido duplicado, enlaces de baja calidad y otros comportamientos que se consideran perjudiciales para los usuarios.
 

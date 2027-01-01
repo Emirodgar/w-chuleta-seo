@@ -5,3 +5,4 @@
 - { fecha: 2027-01-01, guia: seo-inteligencia-artificial, nombre: "SEO e inteligencia artificial", cambio: "Requisitos y medición corregidos. Se añaden los factores que OpenAI cita para ordenar resultados." }
 - { fecha: 2027-01-01, guia: actualizacion-core, nombre: "Actualizaciones de Google", cambio: "Core y spam updates de diciembre de 2026, y la core update preanunciada para enero de 2027." }
 - { fecha: 2027-01-01, guia: chuleta-geo, nombre: "Chuleta GEO (PDF)", cambio: "Medición en Search Console corregida y nuevo requisito de estar incluido en la IA de Google." }
+- { fecha: 2027-01-01, guia: penalizacion-seo, nombre: "Penalización SEO", cambio: "Qué significa el aviso «Major spam problems» y cuánto contenido a escala suele haber que retirar, según la experiencia de Marie Haynes." }
