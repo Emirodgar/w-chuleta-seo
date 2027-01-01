@@ -8,6 +8,7 @@ sitemap: false
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
+{% comment %} La página debe seguir en noindex y fuera del sitemap. {% endcomment %}
 <meta name="robots" content="noindex">
 <title>Radar SEO | ChuletaSEO</title>
 <link rel="icon" href="/favicon.ico">
@@ -35,7 +36,7 @@ sitemap: false
 <main class="r prose">
   <h1>Radar SEO</h1>
   <p class="intro">Lo más destacado de las fuentes de SEO, GEO e IA, actualizado cada mañana. Los resúmenes los escribe una IA a partir de titulares y extractos: antes de usar un dato, abre la fuente.</p>
-  <p class="ir"><a class="btn ghost btn-sm" href="#guias">Cambios en las guías</a> <a class="btn ghost btn-sm" href="https://github.com/Emirodgar/w-chuleta-seo/issues?q=is%3Aissue+is%3Aopen+label%3Aradar">Propuestas por aprobar</a></p>
+  <p class="ir"><a class="btn ghost btn-sm" href="#guias">Cambios en las guías</a></p>
   <div id="dias"><p style="margin-top:40px">Cargando las noticias…</p></div>
   <h2 id="guias">Cambios en las guías</h2>
   {% assign cambios = site.data.cambios | sort: "fecha" | reverse %}{% for c in cambios limit: 20 %}
