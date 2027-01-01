@@ -43,11 +43,23 @@
 - { nombre: "Jakub Motyka", tipo: newsletter, idioma: es, via: rss, feed: "https://lanewsletterseo.substack.com/feed" }
 - { nombre: "NichoSEO", tipo: newsletter, idioma: es, via: rss, filtrar: true, excluir: '^\[Revisada\]', feed: "https://nichoseo.com/rss.xml" }
 - { nombre: "Kaushik", tipo: newsletter, idioma: en, via: rss, feed: "https://www.kaushik.net/avinash/feed/" }
+- { nombre: "Natzir Turrado", tipo: newsletter, idioma: es, via: rss, feed: "https://natzir.com/feed/" }
+- { nombre: "Notas de SEO", tipo: newsletter, idioma: es, via: rss, feed: "https://notasdeseo.com/feed" }
+- { nombre: "INSIGHT Digital", tipo: newsletter, idioma: es, via: rss, feed: "https://insightdigital.substack.com/feed" }
+- { nombre: "#SEOForLunch", tipo: newsletter, idioma: en, via: rss, feed: "https://www.seoforlunch.com/feed" }
+- { nombre: "Aleyda Solis", tipo: newsletter, idioma: en, via: rss, feed: "https://www.aleydasolis.com/en/feed/" }
+- { nombre: "Duane Forrester", tipo: newsletter, idioma: en, via: rss, feed: "https://duaneforresterdecodes.substack.com/feed" }
+- { nombre: "DEJAN", tipo: newsletter, idioma: en, via: rss, filtrar: true, feed: "https://dejan.ai/feed/" }
+- { nombre: "Metehan Yeşilyurt", tipo: newsletter, idioma: en, via: rss, feed: "https://metehan.ai/rss.xml" }
+- { nombre: "Glenn Gabe", tipo: newsletter, idioma: en, via: rss, feed: "https://www.gsqi.com/marketing-blog/feed/" }
+- { nombre: "Lily Ray", tipo: newsletter, idioma: en, via: rss, feed: "https://lilyraynyc.substack.com/feed" }
+- { nombre: "Product-led SEO", tipo: newsletter, idioma: en, via: rss, feed: "https://www.productledseo.com/feed" }
+- { nombre: "Near Media", tipo: newsletter, idioma: en, via: rss, filtrar: true, feed: "https://www.nearmedia.co/rss/" }
+- { nombre: "Ann Smarty", tipo: newsletter, idioma: en, via: rss, feed: "https://www.annsmarty.com/feed" }
 
 # --- Sin feed utilizable: solo por correo ---
 - { nombre: "SEOFOMO", tipo: newsletter, idioma: en, via: correo, web: "https://www.seofomo.co/", motivo: "no publica feed" }
 - { nombre: "SEO Notebook", tipo: newsletter, idioma: en, via: correo, web: "https://seonotebook.com/", motivo: "la web no respondió en la prueba" }
-- { nombre: "#SEOForLunch", tipo: newsletter, idioma: en, via: correo, web: "https://nickleroy.com/newsletter/", motivo: "rechaza lectores automáticos (403)" }
 - { nombre: "Search Engine Land", tipo: medio, idioma: en, via: correo, web: "https://searchengineland.com/", motivo: "rechaza lectores automáticos (403)" }
 - { nombre: "Club Nichero", tipo: newsletter, idioma: es, via: correo, web: "https://clubnichero.com/", motivo: "feed vacío" }
 - { nombre: "Webpositer", tipo: newsletter, idioma: es, via: correo, web: "https://www.webpositer.com/", motivo: "el feed es del blog y no se actualiza desde junio de 2026" }
