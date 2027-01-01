@@ -1,0 +1,4 @@
+.venv/
+vista/
+__pycache__/
+candidatas.json

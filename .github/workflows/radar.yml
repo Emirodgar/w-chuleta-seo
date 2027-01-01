@@ -1,0 +1,56 @@
+name: Radar SEO
+# Lee las fuentes cada mañana y abre una incidencia con propuestas para las guías.
+# No modifica la web. El estado (qué novedades ya se han analizado) vive en la rama radar-datos.
+
+on:
+  schedule:
+    - cron: "17 5 * * *"   # 6:17 en invierno y 7:17 en verano (hora peninsular)
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  issues: write
+
+concurrency: radar
+
+jobs:
+  radar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-python@v7
+        with:
+          python-version: "3.13"
+      - run: pip install -q -r _radar/requirements.txt
+
+      - name: Recuperar el estado
+        run: |
+          if git ls-remote --exit-code --heads origin radar-datos; then
+            git fetch -q origin radar-datos
+            git worktree add -B radar-datos estado origin/radar-datos
+          else
+            git worktree add --orphan -b radar-datos estado
+          fi
+
+      - name: Leer fuentes y analizar
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+        run: python _radar/analizar.py --estado estado/vistas.json --salida propuesta.md
+
+      - name: Abrir incidencia con las propuestas
+        if: hashFiles('propuesta.md') != ''
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh label create radar --color FFD93D --description "Propuestas del radar SEO" --force
+          gh issue create --title "Radar SEO $(date +%d/%m/%Y)" --label radar --assignee "$GITHUB_REPOSITORY_OWNER" --body-file propuesta.md
+
+      - name: Guardar el estado
+        run: |
+          cd estado
+          git add -A
+          if ! git diff --cached --quiet; then
+            git -c user.name="radar" -c user.email="41898282+github-actions[bot]@users.noreply.github.com" commit -q -m "Novedades analizadas"
+            git push -q origin radar-datos
+          fi
