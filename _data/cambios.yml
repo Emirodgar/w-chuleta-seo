@@ -12,3 +12,4 @@
 - { fecha: 2027-01-01, guia: penalizacion-seo, nombre: "Penalización SEO", cambio: "Cómo retirar contenido creado con IA, según John Mueller, de Google." }
 - { fecha: 2027-01-01, guia: informe-ia-search-console, nombre: "Informe de IA en Search Console", cambio: "Guía nueva: qué mide el informe, cómo calcular el peso de la IA en tu tráfico y qué hacer con los datos." }
 - { fecha: 2027-01-01, guia: seo-compras-ia, nombre: "SEO para compras con IA", cambio: "Guía nueva: qué funciona ya en España, cómo eligen productos ChatGPT y Google y qué mejorar en tus fichas." }
+- { fecha: 2027-01-01, guia: seo-compras-ia, nombre: "SEO para compras con IA", cambio: "Nuevo paso: qué deben responder tus páginas de envíos, devoluciones y garantía cuando las lee un asistente." }

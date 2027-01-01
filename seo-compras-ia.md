@@ -133,6 +133,20 @@ No dependas de una sola fuente. Según Ahrefs, las citas de Reddit en ChatGPT ca
 
 Actualiza a la vez la ficha, el feed, los datos estructurados y los marketplaces. OpenAI avisa de que los cambios de precio pueden tardar en reflejarse. Cuando acabe una oferta, retírala de todos los sitios.
 
+### 7. Completa las páginas de envíos, devoluciones y garantía
+
+Quien compra con un asistente puede pedirle: «solo si se puede devolver». Si tu web no lo aclara, el asistente no tiene qué responder.
+
+[Metehan Yeşilyurt](https://metehan.ai/blog/ai-agents-read-policy-pages/){:target="_blank"} analizó las tiendas que mide Peec AI entre agosto y diciembre de 2026. Estas páginas recibían el **0,97 % de las peticiones de agentes** que actuaban por encargo de una persona, frente al 0,11 % de los rastreadores. Es una parte pequeña, y el estudio no mide si mejorarlas aumenta las ventas. Además, Peec AI vende una herramienta para medir este tráfico.
+
+Aun así, es un arreglo barato que también ayuda a quien compra sin IA. Revisa si tu web responde a esto:
+
+- **Devoluciones:** cuántos días hay y desde cuándo cuentan, quién paga el envío y qué pasa con cupones, lotes y regalos.
+- **Envíos:** países, plazos, costes y qué ocurre si el paquete llega tarde o dañado.
+- **Garantía:** qué cubre, cuánto dura y quién la gestiona, la tienda o la marca.
+
+Saca las preguntas de los correos que ya recibe tu equipo de atención al cliente. Publica las respuestas como texto, no dentro de una imagen, y revisa las condiciones con quien lleve la parte legal.
+
 ## Campañas: prepáralas antes
 
 Para Black Friday o Navidad no basta con publicar la semana anterior. iPullRank siguió 416 preguntas de compra durante casi dos años. En la semana del Black Friday de 2025, las listas de «los mejores» pasaron **del 46 % al 65 % de los enlaces** en las respuestas sobre juguetes, mientras las webs de las marcas no ganaron, según el [resumen de PPC Land](https://ppc.land/best-of-lists-climb-to-65-of-ai-black-friday-toy-links-ipullrank-finds/){:target="_blank"}.
@@ -160,7 +174,7 @@ Las visitas que veas en GA4 son **un mínimo**. Parte llega sin referencia y se 
 - [ ] Los atributos opcionales están completos en los productos principales.
 - [ ] Los datos estructurados coinciden con la ficha.
 - [ ] Cada ficha dice para quién es el producto y para quién no.
-- [ ] Envío y devoluciones son fáciles de encontrar.
+- [ ] Envíos, devoluciones y garantía resuelven también los casos especiales.
 - [ ] Hay una lista de preguntas para revisar cada mes.
 
 ## Errores frecuentes
