@@ -2,7 +2,7 @@
 title: Cómo funcionan los algoritmos de Google
 description: Todo lo que necisitas saber para reforzar tu estrategia SEO
 date: 14/07/2022
-date_modified: 19/11/2026
+date_modified: 01/01/2027
 folder: fuentes-informacion
 author: Emirodgar
 layout: default_1
@@ -43,6 +43,20 @@ Anuncian estos cambios en ese panel de estado y a través de las cuentas de Goog
 
 La diferencia de los cambios oficiales o los que no lo son suele ser el tamaño e impacto del mismo. Los oficiales suelen ser cambios muy grandes que afectan de forma directa a millones de páginas. Los no oficiales, suelen ser correcciones o actualizaciones diseñadas para ajustar pequeños desfases por lo que el impacto suele ser menor.
 
+
+## Qué piden las directrices para evaluadores de calidad
+
+Google contrata a evaluadores externos que puntúan resultados siguiendo un [manual público](https://static.googleusercontent.com/media/guidelines.raterhub.com/en//searchqualityevaluatorguidelines.pdf){:target="_blank"}. Sus notas no cambian el posicionamiento de una página concreta, pero el manual deja ver qué considera Google un buen resultado.
+
+La última versión es del 10 de diciembre de 2026. Google la describe como [una actualización menor que no cambia los criterios de puntuación](https://www.seroundtable.com/google-search-quality-raters-guidelines-updated-42734.html){:target="_blank"}. Aun así, aclara varias cosas útiles:
+
+- **Actualizar no es mejorar (apartado 9.4).** Cambiar una página a menudo no la hace de más calidad, y no tocarla nunca tampoco la hace peor. Depende de su propósito. Las fechas falsas que hacen pasar por nuevo un contenido antiguo sí merecen una nota baja.
+- **La información al día importa en más búsquedas (apartado 18).** El manual dice ahora que la mayoría de las consultas se benefician de resultados actualizados.
+- **Consultas con varias condiciones (apartado 12.7.6).** Por ejemplo, un restaurante tranquilo, de comida casera y que admita perros. Para lograr una nota alta (*Highly Meets*), un resultado debe cubrir todas las partes.
+- **Que funcione (apartado 13.3).** Entre las cualidades de un resultado muy útil aparece que permita completar la tarea con facilidad y sin fallos.
+- **Exageraciones (apartado 5.2.3).** Una ficha de producto con promesas claramente exageradas puede recibir una nota baja, aunque el producto no sea dañino.
+
+La consultora Marie Haynes ha comparado las dos versiones y [cree que el cambio es más importante de lo que dice Google](https://www.mariehaynes.com/december-2026-qrg-update/){:target="_blank"}, porque apunta a búsquedas más largas y orientadas a completar tareas. Es su interpretación, no una confirmación de Google.
 
 ## Herramientas para hacer seguimiento de cambios de algoritmo
 

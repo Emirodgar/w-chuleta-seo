@@ -7,7 +7,7 @@ author: Emirodgar
 layout: default_1
 folder: indexacion
 date: 15/02/2021
-date_modified: 19/11/2026
+date_modified: 01/01/2027
   
 ---
 
@@ -77,10 +77,20 @@ Si tenemos problemas para utilizar la etiqueta `noindex`, tenemos la opción de 
 
 Si nos corre mucha prisa la eliminación de dicha página, podemos hacer lo siguiente:
 
-- Aplicar una redirección `301` (permanente) hacia una página similar o hacia la página principal del sitio. Esta solución es posible que genere [errores 404 leves](https://support.google.com/webmasters/answer/181708?hl=es){:target="_blank"} dentro de Google Search Console.
+- Aplicar una redirección `301` (permanente), solo si hay una página equivalente que la sustituya. No redirijas a la página principal: Google lo desaconseja y lo trata como un [error 404 leve](https://developers.google.com/search/docs/crawling-indexing/troubleshoot-crawling-errors?hl=es#soft-404-errors){:target="_blank"}.
 - Hacer que la página genere un [error 404 o 410](https://es.wikipedia.org/wiki/HTTP_410){:target="_blank"} (indicando que esta ya no existe).
 
 Ambas opciones conseguirán que la URL indexada desaparezca del índice de Google, aunque tampoco estará disponible para los usuarios de nuestro sitio web.
+
+### ¿Hay que corregir los errores 404 de Search Console?
+
+En la mayoría de los casos, no. Google [amplió su guía sobre errores 404](https://developers.google.com/search/docs/crawling-indexing/troubleshoot-crawling-errors?hl=es){:target="_blank"} en noviembre de 2026 y aclara lo siguiente:
+
+- **Son normales.** Devolver un 404 o un 410 en páginas que ya no existen no provoca una acción manual ni perjudica la indexación o el posicionamiento del resto del sitio. Comprueba solo que la página no se haya borrado por error o cambiado de dirección.
+- **No gastan presupuesto de rastreo** de forma apreciable cuando Google ya los conoce.
+- **404 y 410 valen lo mismo para la indexación.** El 410 suele hacer que Google vuelva a visitar la URL con menos frecuencia.
+- **No los bloquees en `robots.txt`.** Google necesita rastrear la URL para ver el error y retirarla del índice.
+- **Quítalos del sitemap** si siguen apareciendo en él.
 
 ## Eliminar ficheros indexados
 

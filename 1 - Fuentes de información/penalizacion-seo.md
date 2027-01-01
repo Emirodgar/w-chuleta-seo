@@ -44,6 +44,8 @@ Dentro de Google, hay dos tipos de penalizaciones:
 
    Google no dice cuántas páginas hay que limpiar cuando el problema es el contenido a escala. La consultora Marie Haynes cuenta que, en casi todas las recuperaciones en las que ha trabajado, hubo que eliminar (404 o 410) o poner en `noindex` [entre el 70 % y más del 90 % de las páginas creadas en masa](https://www.mariehaynes.com/manual-actions-guide/){:target="_blank"}. Es su experiencia con clientes, no un umbral oficial.
 
+   Si vas a retirar páginas creadas con IA, John Mueller, de Google, [confirma que tanto `noindex` como un 404 las sacan del índice](https://www.seroundtable.com/google-ai-content-removal-42875.html){:target="_blank"}, aunque algunas tardan meses en volver a rastrearse. También recomienda no quedarse en lo mínimo: además de quitar lo malo, hay que mejorar de forma visible lo que se queda. Tienes el proceso en [eliminar páginas indexadas en Google](https://chuletaseo.com/eliminar-pagina-indexada-google).
+
 2. **Penalización automática o algorítmica**: Una penalización algorítmica es cuando el algoritmo de Google detecta que tu sitio web no cumple con sus directrices de calidad y te penaliza automáticamente. Esto puede deberse a una variedad de factores, como el uso excesivo de palabras clave, contenido duplicado, enlaces de baja calidad y otros comportamientos que se consideran perjudiciales para los usuarios.
 
 
