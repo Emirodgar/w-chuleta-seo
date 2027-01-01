@@ -1,6 +1,18 @@
 [
  {
   "fecha": "2027-01-01",
+  "destacados": [],
+  "resto": [
+   {
+    "fuente": "Duane Forrester",
+    "titulo": "You're on the list!",
+    "url": "https://duaneforresterdecodes.substack.com/p/product-rewrite-guide-for-ai-optimization-pdf",
+    "fecha": "2027-01-01"
+   }
+  ]
+ },
+ {
+  "fecha": "2027-01-01",
   "destacados": [
    {
     "titulo": "Los agentes de IA priorizan las páginas de políticas en tiendas online",
