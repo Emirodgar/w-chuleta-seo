@@ -124,7 +124,7 @@ def guardar_destacados(ruta, destacados, nuevas):
 
 
 def elegir_temas(novedades, guias):
-    lista = "\n".join(f"{i}. [{n['tipo']}] {n['fuente']}: {n['titulo']} — {BeautifulSoup(n['_resumen'], 'html.parser').get_text(' ')[:900]}"
+    lista = "\n".join(f"{i}. [{n['tipo']}] {n['fuente']}: {n['titulo']} — {BeautifulSoup(n['_resumen'], 'html.parser').get_text(' ')[:4000 if n.get('_correo') else 900]}"
                       for i, n in enumerate(novedades))
     indice = "\n".join(f"{k}: {g['titulo']}" for k, g in guias.items())
     datos = gemini(f"""Eres editor de ChuletaSEO, una web de guías prácticas de SEO y búsqueda con IA en español.
@@ -161,6 +161,8 @@ GUÍAS
 
 def leer_pagina(n):
     resumen = BeautifulSoup(n["_resumen"], "html.parser").get_text(" ", strip=True)
+    if n.get("_correo"):  # el mensaje ya trae el texto completo
+        return f"{n['titulo']} ({n['fecha']}, {n['fuente']})\n{resumen}"
     try:
         r = requests.get(n["url"], timeout=20, headers={"User-Agent": "Mozilla/5.0 (compatible; feed-reader/1.0)"})
         r.raise_for_status()
@@ -238,7 +240,7 @@ def main():
 
     vistas = json.loads(a.estado.read_text(encoding="utf-8")) if a.estado.exists() else {}
     novedades, fallos, total = leer_todas(DIAS)
-    if len(fallos) == total:
+    if len(fallos) >= total:
         print("No se ha podido leer ninguna fuente")
         return 1
     nuevas = list({clave(n): n for n in novedades if clave(n) not in vistas}.values())

@@ -2,7 +2,8 @@
 # tipo: oficial | medio | estudio | newsletter
 # filtrar: true -> solo entran titulares que casen con los temas de _radar/guias.yml
 # excluir: expresión regular -> se descartan los titulares que casen
-# via: rss | correo (sin feed utilizable: hay que suscribirse con un buzón)
+# via: rss | correo (sin feed utilizable: se lee del buzón del radar si tiene "remitente")
+# remitente: dirección exacta desde la que llega. Para verla: Actions > Radar SEO > Run workflow > "remitentes"
 
 # --- Oficiales ---
 - { nombre: "Google: cambios en la documentación de Search", tipo: oficial, idioma: en, via: rss, feed: "https://developers.google.com/search/updates/search_docs_updates.rss" }
@@ -54,13 +55,13 @@
 - { nombre: "Ann Smarty", tipo: newsletter, idioma: en, via: rss, feed: "https://www.annsmarty.com/feed" }
 
 # --- Sin feed utilizable: solo por correo ---
-- { nombre: "SEOFOMO", tipo: newsletter, idioma: en, via: correo, web: "https://www.seofomo.co/", motivo: "no publica feed" }
-- { nombre: "SEO Notebook", tipo: newsletter, idioma: en, via: correo, web: "https://seonotebook.com/", motivo: "la web no respondió en la prueba" }
+- { nombre: "SEOFOMO", tipo: newsletter, idioma: en, via: correo, remitente: "seofomo@orainti.com", web: "https://www.seofomo.co/", motivo: "no publica feed" }
+- { nombre: "SEO Notebook", tipo: newsletter, idioma: en, via: correo, remitente: "steve@seonotebook.com", web: "https://seonotebook.com/", motivo: "la web no respondió en la prueba" }
 - { nombre: "Search Engine Land", tipo: medio, idioma: en, via: correo, web: "https://searchengineland.com/", motivo: "rechaza lectores automáticos (403)" }
 - { nombre: "Club Nichero", tipo: newsletter, idioma: es, via: correo, web: "https://clubnichero.com/", motivo: "feed vacío" }
 - { nombre: "Webpositer", tipo: newsletter, idioma: es, via: correo, web: "https://www.webpositer.com/", motivo: "el feed es del blog y no se actualiza desde junio de 2026" }
-- { nombre: "Women in Tech SEO", tipo: newsletter, idioma: en, via: correo, web: "https://www.womenintechseo.com/newsletter/", motivo: "no publica feed" }
-- { nombre: "Jakub Motyka", tipo: newsletter, idioma: es, via: correo, web: "https://lanewsletterseo.substack.com/", motivo: "rechaza la lectura desde GitHub (403)" }
-- { nombre: "INSIGHT Digital", tipo: newsletter, idioma: es, via: correo, web: "https://insightdigital.substack.com/", motivo: "rechaza la lectura desde GitHub (403)" }
-- { nombre: "Duane Forrester", tipo: newsletter, idioma: en, via: correo, web: "https://duaneforresterdecodes.substack.com/", motivo: "rechaza la lectura desde GitHub (403)" }
-- { nombre: "Lily Ray", tipo: newsletter, idioma: en, via: correo, web: "https://lilyraynyc.substack.com/", motivo: "rechaza la lectura desde GitHub (403)" }
+- { nombre: "Women in Tech SEO", tipo: newsletter, idioma: en, via: correo, remitente: "contact@womenintechseo.com", web: "https://www.womenintechseo.com/newsletter/", motivo: "no publica feed" }
+- { nombre: "Jakub Motyka", tipo: newsletter, idioma: es, via: correo, remitente: "lanewsletterseo@substack.com", web: "https://lanewsletterseo.substack.com/", motivo: "rechaza la lectura desde GitHub (403)" }
+- { nombre: "INSIGHT Digital", tipo: newsletter, idioma: es, via: correo, remitente: "insightdigital@substack.com", web: "https://insightdigital.substack.com/", motivo: "rechaza la lectura desde GitHub (403)" }
+- { nombre: "Duane Forrester", tipo: newsletter, idioma: en, via: correo, remitente: "duaneforresterdecodes@substack.com", web: "https://duaneforresterdecodes.substack.com/", motivo: "rechaza la lectura desde GitHub (403)" }
+- { nombre: "Lily Ray", tipo: newsletter, idioma: en, via: correo, remitente: "lilyraynyc@substack.com", web: "https://lilyraynyc.substack.com/", motivo: "rechaza la lectura desde GitHub (403)" }

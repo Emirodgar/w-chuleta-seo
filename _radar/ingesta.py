@@ -16,6 +16,8 @@ import feedparser
 import requests
 import yaml
 
+from correo import leer_correo
+
 AQUI = Path(__file__).resolve().parent
 SALIDA = AQUI / "candidatas.json"
 
@@ -68,14 +70,15 @@ def leer(fuente, guias, desde):
 
 
 def leer_todas(dias):
-    """Devuelve (novedades, fallos, número de feeds)."""
+    """Devuelve (novedades, fallos, número de feeds), con las newsletters del buzón si está configurado."""
     fuentes = yaml.safe_load((AQUI.parent / "_data" / "fuentes.yml").read_text(encoding="utf-8"))
     guias = yaml.safe_load((AQUI / "guias.yml").read_text(encoding="utf-8"))
     activas = [f for f in fuentes if f["via"] == "rss"]
     desde = time.time() - dias * 86400
     with ThreadPoolExecutor(8) as pool:
         resultados = list(pool.map(lambda f: leer(f, guias, desde), activas))
-    return [n for ns, _ in resultados for n in ns], [err for _, err in resultados if err], len(activas)
+    correo, fallos = leer_correo(fuentes, dias)
+    return [n for ns, _ in resultados for n in ns] + correo, [err for _, err in resultados if err] + fallos, len(activas)
 
 
 def main():
@@ -87,6 +90,7 @@ def main():
     nuevas = 0
     for n in novedades:
         n.pop("_resumen")
+        n.pop("_correo", None)
         nuevas += clave(n) not in todas
         todas[clave(n)] = n
     lista = sorted(todas.values(), key=lambda n: (n["fecha"], n["titulo"]), reverse=True)

@@ -6,6 +6,11 @@ on:
   schedule:
     - cron: "17 5 * * *"   # 6:17 en invierno y 7:17 en verano (hora peninsular)
   workflow_dispatch:
+    inputs:
+      remitentes:
+        description: "Mostrar los remitentes del buzón (registro público)"
+        type: boolean
+        default: false
 
 permissions:
   contents: write
@@ -36,7 +41,16 @@ jobs:
       - name: Leer fuentes y analizar
         env:
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          RADAR_EMAIL: ${{ secrets.RADAR_EMAIL }}
+          RADAR_EMAIL_PASSWORD: ${{ secrets.RADAR_EMAIL_PASSWORD }}
         run: python -u _radar/analizar.py --estado estado/vistas.json --salida propuesta.md
+
+      - name: Mostrar los remitentes del buzón
+        if: inputs.remitentes
+        env:
+          RADAR_EMAIL: ${{ secrets.RADAR_EMAIL }}
+          RADAR_EMAIL_PASSWORD: ${{ secrets.RADAR_EMAIL_PASSWORD }}
+        run: python -u _radar/correo.py
 
       - name: Abrir incidencia con las propuestas
         if: hashFiles('propuesta.md') != ''
