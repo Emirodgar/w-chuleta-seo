@@ -69,60 +69,6 @@
   ],
   "resto": [
    {
-    "fuente": "NichoSEO",
-    "titulo": "[Revisada] Auditoría de GEO: el checklist completo, en orden",
-    "url": "https://nichoseo.com/blog/auditoria-geo-checklist-completo/",
-    "fecha": "2027-01-01"
-   },
-   {
-    "fuente": "NichoSEO",
-    "titulo": "[Revisada] Core Web Vitals: qué son, umbrales y cómo mejorarlos",
-    "url": "https://nichoseo.com/blog/core-web-vitals/",
-    "fecha": "2027-01-01"
-   },
-   {
-    "fuente": "NichoSEO",
-    "titulo": "[Revisada] Crawlers de IA: qué poner en tu robots.txt",
-    "url": "https://nichoseo.com/blog/crawlers-de-ia/",
-    "fecha": "2027-01-01"
-   },
-   {
-    "fuente": "NichoSEO",
-    "titulo": "[Revisada] Los errores más comunes en GEO y cómo detectarlos",
-    "url": "https://nichoseo.com/blog/errores-comunes-en-geo/",
-    "fecha": "2027-01-01"
-   },
-   {
-    "fuente": "NichoSEO",
-    "titulo": "[Revisada] Cómo armar una estrategia de GEO en 90 días",
-    "url": "https://nichoseo.com/blog/estrategia-geo-en-90-dias/",
-    "fecha": "2027-01-01"
-   },
-   {
-    "fuente": "NichoSEO",
-    "titulo": "[Revisada] GEO multimodal: qué lee la IA de tu video y tu podcast",
-    "url": "https://nichoseo.com/blog/geo-multimodal/",
-    "fecha": "2027-01-01"
-   },
-   {
-    "fuente": "NichoSEO",
-    "titulo": "[Revisada] ¿Google penaliza el contenido hecho con IA?",
-    "url": "https://nichoseo.com/blog/google-penaliza-contenido-con-ia/",
-    "fecha": "2027-01-01"
-   },
-   {
-    "fuente": "NichoSEO",
-    "titulo": "[Revisada] Keyword research: cómo hacerlo paso a paso",
-    "url": "https://nichoseo.com/blog/keyword-research/",
-    "fecha": "2027-01-01"
-   },
-   {
-    "fuente": "NichoSEO",
-    "titulo": "[Revisada] Qué es el marcado Schema: para qué sirve",
-    "url": "https://nichoseo.com/blog/marcado-schema/",
-    "fecha": "2027-01-01"
-   },
-   {
     "fuente": "Search Engine Roundtable",
     "titulo": "Google's John Mueller On Removing AI Content From Your Web Site",
     "url": "https://www.seroundtable.com/google-ai-content-removal-42875.html",
@@ -132,48 +78,6 @@
     "fuente": "Search Engine Roundtable",
     "titulo": "ChatGPT Showing Google's AI Referrer URLs In Search Results",
     "url": "https://www.seroundtable.com/chatgpt-google-ai-url-42877.html",
-    "fecha": "2026-12-31"
-   },
-   {
-    "fuente": "NichoSEO",
-    "titulo": "[Revisada] Qué es AI Overview: cómo elige las fuentes que cita",
-    "url": "https://nichoseo.com/blog/ai-overview-de-google/",
-    "fecha": "2026-12-31"
-   },
-   {
-    "fuente": "NichoSEO",
-    "titulo": "[Revisada] Qué fuentes usa AI Overview y cómo las elige",
-    "url": "https://nichoseo.com/blog/fuentes-de-ai-overview/",
-    "fecha": "2026-12-31"
-   },
-   {
-    "fuente": "NichoSEO",
-    "titulo": "[Revisada] GEO para negocios locales: ficha, reseñas y voz",
-    "url": "https://nichoseo.com/blog/geo-para-negocios-locales/",
-    "fecha": "2026-12-31"
-   },
-   {
-    "fuente": "NichoSEO",
-    "titulo": "[Revisada] GEO vs SEO: diferencias, qué comparten y qué hacer distinto",
-    "url": "https://nichoseo.com/blog/geo-vs-seo/",
-    "fecha": "2026-12-31"
-   },
-   {
-    "fuente": "NichoSEO",
-    "titulo": "[Revisada] Qué es el GEO (SEO para IA): guía para principiantes",
-    "url": "https://nichoseo.com/blog/que-es-el-geo/",
-    "fecha": "2026-12-31"
-   },
-   {
-    "fuente": "NichoSEO",
-    "titulo": "[Revisada] Cómo ver en GA4 el tráfico que llega desde la IA",
-    "url": "https://nichoseo.com/blog/trafico-de-ia-en-ga4/",
-    "fecha": "2026-12-31"
-   },
-   {
-    "fuente": "NichoSEO",
-    "titulo": "[Revisada] Cuánto tráfico se pierde con AI Overviews: los datos que hay",
-    "url": "https://nichoseo.com/blog/trafico-perdido-con-ai-overviews/",
     "fecha": "2026-12-31"
    },
    {
