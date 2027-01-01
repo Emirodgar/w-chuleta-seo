@@ -1,6 +1,6 @@
 ---
 title: Evita fragmentos de texto y vistas previas en Google
-description: 
+description: "Cómo usar nosnippet, max-snippet y data-nosnippet para decidir qué texto muestra Google de tu web, y cómo afecta a AI Overviews y AI Mode."
 date: 22/03/2023
 date_modified: 19/11/2026
 folder: contenidos

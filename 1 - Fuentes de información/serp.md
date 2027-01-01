@@ -1,6 +1,6 @@
 ---
 title: ¿Qué son las SERP?
-description: 
+description: "Qué son las SERP o páginas de resultados de un buscador, qué elementos muestran, por qué cambian según el usuario y qué puedes configurar de tu resultado."
 date: 06/03/2023
 date_modified: 19/11/2026
 folder: fuentes-informacion

@@ -1,6 +1,6 @@
 ---
 title: Cómo identificar los robots de búsqueda
-description: 
+description: "Cómo comprobar si una visita es de Googlebot o Bingbot de verdad: user-agents, listas oficiales de IP y DNS inversa. Con acceso a los rastreadores de IA."
 date: 04/05/2022
 date_modified: 19/11/2026
 folder: fuentes-informacion
