@@ -69,6 +69,8 @@ Los fundamentos oficiales son los de siempre. Encima de ellos, estas son las pr�
 
 Esto es criterio práctico, no una receta oficial. Google insiste en que no hay un truco específico para la IA.
 
+Si vendes productos, sigue además la guía de [SEO para compras con IA](https://chuletaseo.com/seo-compras-ia).
+
 ## Qué no hace falta
 
 Google no pide archivos ni formatos nuevos para aparecer en sus experiencias de IA, ni un tipo de contenido distinto al que ya funciona en búsqueda. Si alguien te vende un "archivo para IA" como imprescindible para Google, pídele la documentación oficial.

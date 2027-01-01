@@ -81,6 +81,8 @@ La [documentación](https://developers.google.com/search/docs/appearance/structu
 
 Para [fragmentos de producto](https://developers.google.com/search/docs/appearance/structured-data/product-snippet){:target="_blank"} se exige `name` y al menos uno de `review`, `aggregateRating` u `offers`. Google distingue entre fichas donde se puede comprar (informe de fichas de comerciante) y otras páginas de producto, como reseñas.
 
+Si tienes una tienda, mira el ejemplo completo y el resto de pasos en [SEO para compras con IA](https://chuletaseo.com/seo-compras-ia).
+
 ## Lo que ya no da resultados: FAQ y HowTo
 
 - **FAQ:** la documentación de Google indica que el resultado enriquecido de preguntas frecuentes **dejó de mostrarse el 7 de mayo de 2026** y que la documentación se retiró el 15 de junio de 2026.
