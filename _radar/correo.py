@@ -120,19 +120,21 @@ def leer_correo(fuentes, dias):
 def main():
     m = conectar()
     print("Acceso correcto")
+    nombres = {"\\All": "Todos (incluye archivados)", "\\Junk": "Spam", "\\Trash": "Papelera"}
     for linea in m.list()[1]:
         linea = linea.decode(errors="replace")
-        if re.search(r'(^|\s)"?INBOX"?$', linea) or "\\Junk" in linea:
-            carpeta = re.search(r'"([^"]+)"$', linea)
-            carpeta = carpeta[1] if carpeta else "INBOX"
-            vistos = {}
-            for msj in mensajes(m, 7, carpeta):
-                k = (remitente(msj), "firma válida" if autentico(msj) else "SIN FIRMA")
-                vistos[k] = vistos.get(k, 0) + 1
-            print("Carpeta", "Spam" if "\\Junk" in linea else "Recibidos", sum(vistos.values()))
-            for (r, firma), n in sorted(vistos.items()):
-                if not r.endswith("google.com"):
-                    print(f"  {n}  {r}  {firma}")
+        nombre = next((n for marca, n in nombres.items() if marca in linea), None)
+        carpeta = re.search(r'"([^"]+)"$', linea)
+        if not nombre or not carpeta:
+            continue
+        vistos = {}
+        for msj in mensajes(m, 7, carpeta[1]):
+            k = (remitente(msj), "firma válida" if autentico(msj) else "SIN FIRMA")
+            vistos[k] = vistos.get(k, 0) + 1
+        print("Carpeta", nombre, sum(vistos.values()))
+        for (r, firma), n in sorted(vistos.items()):
+            if not r.endswith("google.com"):
+                print(f"  {n}  {r}  {firma}")
     m.logout()
 
 
