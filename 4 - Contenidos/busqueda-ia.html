@@ -1,0 +1,27 @@
+---
+title: Búsqueda con IA - Lo que está vigente hoy
+description: "Qué funciona, qué se puede medir y qué puedes controlar en AI Overviews, AI Mode y ChatGPT. Ordenado por tema y enlazado con cada guía."
+date: 01/01/2027
+date_modified: 01/01/2027
+folder: contenidos
+author: Emirodgar
+layout: default_1
+permalink: busqueda-ia
+hub: busqueda-ia
+bloques:
+  - titulo: Cómo eligen las fuentes
+    vigente: "En Google, la página debe estar indexada y poder mostrarse con fragmento, y el sitio debe estar incluido en las funciones de IA. No hace falta marcado especial ni llms.txt. En ChatGPT pesan la relevancia, la actualidad y la intención."
+    guias:
+      - { url: seo-inteligencia-artificial, nombre: "SEO e inteligencia artificial" }
+  - titulo: Qué puedes controlar
+    vigente: "Hay tres decisiones distintas: salir en las respuestas de IA de Google (control de Search Console), que usen tu contenido para entrenar (<code>Google-Extended</code>, <code>GPTBot</code>) y aparecer en la búsqueda de ChatGPT (<code>OAI-SearchBot</code>)."
+    guias:
+      - { url: rastreadores-ia-robots-txt, nombre: "Rastreadores de IA y robots.txt" }
+      - { url: nosnippet, nombre: "Limitar fragmentos con nosnippet" }
+  - titulo: Qué puedes medir
+    vigente: "Search Console ya separa los clics, las impresiones y el CTR de AI Overviews y AI Mode. GA4 mide las visitas desde asistentes como ChatGPT. Las menciones sin clic siguen fuera de ambas herramientas."
+    guias:
+      - { url: google-search-console, nombre: "Google Search Console" }
+      - { url: medir-trafico-ia-ga4, nombre: "Medir el tráfico de IA en GA4" }
+---
+{% include hub.html %}

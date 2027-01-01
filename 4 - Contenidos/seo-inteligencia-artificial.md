@@ -10,6 +10,8 @@ permalink: seo-inteligencia-artificial
   
 ---
 
+> Si solo quieres ver lo vigente y los últimos cambios, está resumido por temas en [Búsqueda con IA](https://chuletaseo.com/busqueda-ia).
+
 La búsqueda con IA no sustituye al SEO, pero cambia lo que significa "salir en Google". Ahora no basta con aparecer en una lista de enlaces: hay que ser una fuente que la IA decida usar en su respuesta. A eso se le llama **GEO** (*Generative Engine Optimization*).
 {:.lead}
 

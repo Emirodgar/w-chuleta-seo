@@ -1,0 +1,67 @@
+# Novedades aprobadas. Cada una pertenece a un bloque (un hub) y a una guía que ya existe.
+# tipo: oficial | estudio
+
+- fecha: 2026-12-09
+  hub: busqueda-ia
+  guia: google-search-console
+  titulo: Los datos de IA llegan a la API de Search Console
+  resumen: "El parámetro <code>scope: generativeAi</code> devuelve clics, impresiones y CTR de las funciones de IA, con histórico desde el 18 de mayo de 2026. No incluye posición media ni desglose por consulta."
+  tipo: oficial
+  fuente: Google Search Central
+  url: https://developers.google.com/search/blog/2026/12/search-console-api-ai-platforms
+
+- fecha: 2026-12-01
+  hub: busqueda-ia
+  guia: google-search-console
+  titulo: Search Console muestra los clics y el CTR de la IA
+  resumen: "El informe de rendimiento en IA generativa solo daba impresiones. Ahora suma clics y CTR, y el informe Insights empieza a agrupar las consultas por tema con tu cuota de impresiones. Esta última parte se despliega de forma gradual."
+  tipo: oficial
+  fuente: Google Search Central
+  url: https://developers.google.com/search/blog/2026/12/search-generative-ai-insights
+
+- fecha: 2026-12-01
+  hub: busqueda-ia
+  guia: medir-trafico-ia-ga4
+  titulo: "Un parámetro identifica los clics de IA, pero solo en Reino Unido"
+  resumen: "Google añade <code>googsrc=ai-uk</code> a las URLs cuando alguien en Reino Unido hace clic desde sus funciones de IA. Si tienes tráfico británico, puedes crear un segmento en tu analítica. En España no se aplica."
+  tipo: oficial
+  fuente: Documentación de Google
+  url: https://developers.google.com/search/docs/monitor-debug/identify-google-search-traffic
+
+- fecha: 2026-12-08
+  hub: busqueda-ia
+  guia: rastreadores-ia-robots-txt
+  titulo: Cloudflare compartirá señales de tus páginas con buscadores e IA
+  resumen: "Desde el 15 de enero de 2027 comunicará qué páginas públicas existen, si cargan y si han cambiado, sin enviar su contenido. Viene activado en todos los planes. Se apaga en <em>Agent Readiness → Overview</em>, y tus bloqueos a bots se respetan."
+  tipo: oficial
+  fuente: Cloudflare
+  url: https://blog.cloudflare.com/ai-discovery/
+
+- fecha: 2026-08-31
+  hub: busqueda-ia
+  guia: rastreadores-ia-robots-txt
+  titulo: Search Console permite excluir tu web de las funciones de IA
+  resumen: "El control <em>Search generative AI</em>, ya disponible para todos los sitios, decide si apareces en AI Overviews, AI Mode y la IA de Discover. Por defecto estás incluido. Excluirte no afecta al resto de la búsqueda."
+  tipo: oficial
+  fuente: Ayuda de Search Console
+  url: https://support.google.com/webmasters/answer/16908024?hl=en
+
+- fecha: 2026-12-02
+  hub: busqueda-ia
+  guia: seo-inteligencia-artificial
+  titulo: Google unifica su documentación sobre IA en una sola guía
+  resumen: "La antigua página de funciones de IA redirige a la guía de optimización. En ella, Google descarta llms.txt, trocear el contenido y reescribirlo para la IA, y avisa de que crear páginas para cada variante de una consulta puede incumplir su política de spam."
+  tipo: oficial
+  fuente: Documentación de Google
+  url: https://developers.google.com/search/docs/fundamentals/ai-optimization-guide
+
+- fecha: 2026-12-27
+  hub: busqueda-ia
+  guia: seo-inteligencia-artificial
+  titulo: OpenAI explica cómo ordena los resultados ChatGPT
+  resumen: "Cita tres factores: relevancia, actualidad e intención. También reconoce que usa otros proveedores de búsqueda, cuyo orden puede influir en el panel de fuentes. La memoria viene desactivada por defecto en el Espacio Económico Europeo."
+  tipo: oficial
+  fuente: Ayuda de OpenAI
+  url: https://help.openai.com/en/articles/20001763-chatgpt-search-recommendation-ranking-and-personalization
+  via: 10 Blue Links
+  via_url: https://useo.es/ranking-resultados-chatgpt/

@@ -2,7 +2,7 @@
 title: Contenidos SEO - Guías y herramientas gratuitas
 description: Aprende a trabajar los contenidos SEO de forma eficiente
 date: 23/08/2022
-date_modified: 19/11/2026
+date_modified: 01/01/2027
 folder: contenidos
 layout: default_1
 author: Emirodgar
@@ -16,7 +16,7 @@ redirect_from:
 
 Uno de los pilares fundamentales de cualquier estrategia SEO son los contenidos. Trabajarlos adecuadamente nos ayudará a generar una ventaja competitiva dentro de nuestro sector.
 
-> ChatGPT y otras [soluciones de inteligencia artificial tienen un impacto en SEO](https://chuletaseo.com/seo-inteligencia-artificial). Entender el comportamiento de estas herramientas es clave para alinearnos y potenciar nuestro valor diferencial. Si quieres trabajar tus contenidos para que los citen los motores de respuesta, consulta la [Chuleta GEO](https://chuletaseo.com/chuleta-geo).
+> ChatGPT y otras [soluciones de inteligencia artificial tienen un impacto en SEO](https://chuletaseo.com/seo-inteligencia-artificial). Entender el comportamiento de estas herramientas es clave para alinearnos y potenciar nuestro valor diferencial. Si quieres trabajar tus contenidos para que los citen los motores de respuesta, consulta la [Chuleta GEO](https://chuletaseo.com/chuleta-geo). Y para saber qué está vigente hoy y qué ha cambiado, tienes [Búsqueda con IA](https://chuletaseo.com/busqueda-ia).
 
 ## Primeros pasos en contenidos SEO 
 

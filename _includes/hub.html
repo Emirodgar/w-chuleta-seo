@@ -1,0 +1,25 @@
+{%- comment -%}
+  Hub temático. La página define page.hub y page.bloques; las novedades salen de _data/novedades.yml.
+  Cada bloque resume lo vigente, enlaza sus guías y lista las novedades que las afectan.
+{%- endcomment -%}
+{% assign del_hub = site.data.novedades | where: "hub", page.hub | sort: "fecha" | reverse %}
+{% for bloque in page.bloques %}
+<section class="hub-bloque">
+  <h2 id="bloque-{{ forloop.index }}">{{ bloque.titulo }}</h2>
+  <p class="lead">{{ bloque.vigente }}</p>
+  <p class="hub-guias">{% for g in bloque.guias %}<a class="btn ghost btn-sm" href="/{{ g.url }}">{{ g.nombre }}</a> {% endfor %}</p>
+  <p class="hub-etiqueta"><strong>Qué ha cambiado</strong></p>
+  <ul class="hub-lista">
+  {% for n in del_hub %}{% for g in bloque.guias %}{% if g.url == n.guia %}
+    <li>
+      <time datetime="{{ n.fecha | date: "%Y-%m-%d" }}">{{ n.fecha | date: "%d/%m/%Y" }}</time>
+      <div>
+        <h3>{{ n.titulo }}</h3>
+        <p>{{ n.resumen }}</p>
+        <p class="hub-fuente">Fuente: <a href="{{ n.url }}" target="_blank" rel="noopener">{{ n.fuente }}</a>{% if n.via %}, vía <a href="{{ n.via_url }}" target="_blank" rel="noopener">{{ n.via }}</a>{% endif %}</p>
+      </div>
+    </li>
+  {% endif %}{% endfor %}{% endfor %}
+  </ul>
+</section>
+{% endfor %}
