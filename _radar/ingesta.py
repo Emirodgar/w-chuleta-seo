@@ -52,6 +52,8 @@ def leer(fuente, guias, desde):
         if not fecha or calendar.timegm(fecha) < desde or not e.get("link"):
             continue
         titulo = re.sub(r"\s+", " ", e.get("title", "")).strip()
+        if fuente.get("excluir") and re.search(fuente["excluir"], titulo, re.I):
+            continue
         # En las fuentes oficiales el resumen describe el cambio; en el resto suele añadir ruido.
         texto = titulo + " " + e.get("summary", "") if fuente["tipo"] == "oficial" else titulo
         afectadas = relacionar(texto, guias)

@@ -1,6 +1,7 @@
 # Fuentes del radar. Feeds probados el 01/01/2027.
 # tipo: oficial | medio | estudio | newsletter
 # filtrar: true -> solo entran titulares que casen con los temas de _radar/guias.yml
+# excluir: expresión regular -> se descartan los titulares que casen
 # via: rss | correo (sin feed utilizable: hay que suscribirse con un buzón)
 
 # --- Oficiales ---
@@ -40,7 +41,7 @@
 - { nombre: "SEOpatía", tipo: newsletter, idioma: es, via: rss, feed: "https://seopatia.estevecastells.com/feed" }
 - { nombre: "MJ Cachón", tipo: newsletter, idioma: es, via: rss, feed: "https://www.mjcachon.com/feed/" }
 - { nombre: "Jakub Motyka", tipo: newsletter, idioma: es, via: rss, feed: "https://lanewsletterseo.substack.com/feed" }
-- { nombre: "NichoSEO", tipo: newsletter, idioma: es, via: rss, filtrar: true, feed: "https://nichoseo.com/rss.xml" }
+- { nombre: "NichoSEO", tipo: newsletter, idioma: es, via: rss, filtrar: true, excluir: '^\[Revisada\]', feed: "https://nichoseo.com/rss.xml" }
 - { nombre: "Kaushik", tipo: newsletter, idioma: en, via: rss, feed: "https://www.kaushik.net/avinash/feed/" }
 
 # --- Sin feed utilizable: solo por correo ---
