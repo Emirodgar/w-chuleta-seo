@@ -1,0 +1,120 @@
+# Bloques para la newsletter sobre lo ya publicado en las guías. Salen en /radar/procesado (noindex).
+# edicion: jueves de envío | texto: Markdown, con enlaces completos | nota: aviso para el editor, no se copia
+# Al publicar un cambio en una guía se añade aquí su bloque. El repositorio es público.
+
+- edicion: 2027-01-07
+  guia: informe-ia-search-console
+  titulo: "Más clics de IA no significa más tráfico"
+  texto: |
+    Search Console ya enseña los clics que recibís desde AI Overviews y AI Mode, y el primer error es **sumarlos a los de siempre**. Ya están incluidos en el informe general, así que hay que dividir: clics de IA entre clics totales.
+
+    El segundo error es celebrar antes de tiempo. En los 9 sitios que analizó Growth Memo, los clics de IA subieron un 6,8 % entre mayo y diciembre, pero **el total cayó un 14,6 %**. Mirad siempre las dos cifras juntas.
+
+    Os he preparado una guía para [leer el informe de IA de Search Console](https://chuletaseo.com/informe-ia-search-console): qué mide, cómo saber si vuestro CTR es bueno y qué páginas revisar primero. Y si tenéis que llevar estos datos a una reunión de negocio, en mi web os cuento [cómo los trabajaría yo](https://emirodgar.com/informe-ia-generativa-search-console).
+  nota: "El 3 de diciembre ya contaste que Search Console muestra los clics, y el 17, lo de la API. Aquí lo nuevo es cómo interpretarlos."
+
+- edicion: 2027-01-07
+  guia: seo-compras-ia
+  titulo: "Comprar con IA: qué funciona ya en España"
+  texto: |
+    Se habla mucho de pagar sin salir de AI Mode o de subir vuestro catálogo a ChatGPT. El problema es que casi todo lo que leéis está pensado para Estados Unidos.
+
+    A día de hoy, **el pago dentro de Google no está disponible en España** y el feed estándar de ChatGPT se dirige a Estados Unidos. Lo que sí podéis usar son las fichas gratuitas de Merchant Center, y dejar que ChatGPT lea vuestra web.
+
+    Tampoco perdáis la perspectiva: en las 12.655 tiendas que analizó Ahrefs, ChatGPT y AI Mode sumaban cerca del 1 % de las visitas. Es poco, pero lo que os pide la IA (fichas completas, precios coherentes y reseñas) también os sirve para el SEO de siempre.
+
+    Tenéis los pasos por orden en la nueva guía de [SEO para compras con IA](https://chuletaseo.com/seo-compras-ia). Y si queréis entrar en el detalle del feed y de ChatGPT Shopping, lo desarrollo en [GEO para ecommerce](https://emirodgar.com/geo-ecommerce).
+
+- edicion: 2027-01-07
+  guia: seo-compras-ia
+  titulo: "Las páginas aburridas que leen los agentes"
+  texto: |
+    ¿Cuánto hace que no revisáis vuestra página de devoluciones? Metehan Yeşilyurt ha analizado las tiendas que mide Peec AI y ha visto que los agentes que actúan por encargo de una persona dedican a las páginas de envíos, devoluciones y garantía **el 0,97 % de sus peticiones**, frente al 0,11 % de los rastreadores.
+
+    Es una parte pequeña y el estudio no demuestra que arreglarlas venda más. Pero si alguien le pide a su asistente "cómpralo solo si se puede devolver" y vuestra web no lo aclara, el asistente no tiene qué responder.
+
+    El arreglo es barato: coged las preguntas que ya recibe vuestro equipo de atención al cliente y **contestadlas en la página, en texto**. Os dejo la lista de lo que debería resolver cada una en [la guía](https://chuletaseo.com/seo-compras-ia), y aquí tenéis el resto de pasos para [preparar vuestra web para los agentes](https://emirodgar.com/preparar-web-agentes-ia).
+
+- edicion: 2027-01-07
+  guia: rastreadores-ia-robots-txt
+  titulo: "Si usáis Cloudflare, tenéis hasta el 15 de enero"
+  texto: |
+    Desde el **15 de enero**, Cloudflare compartirá con buscadores y servicios de IA qué páginas públicas tenéis, si cargan, si han cambiado y cuánto interés reciben. No envía el contenido y respeta vuestros bloqueos, pero viene activado en todos los planes.
+
+    Si no queréis participar, apagad *Share site and page insights* en *Agent Readiness → Overview* antes de esa fecha.
+
+    Está explicado junto al resto de controles en la guía de [rastreadores de IA y robots.txt](https://chuletaseo.com/rastreadores-ia-robots-txt). Si además estáis decidiendo qué bots dejar pasar, esta es [la segmentación que aplico yo](https://emirodgar.com/segmentar-bloqueo-bots).
+  nota: "Caduca: solo tiene sentido en la edición del 7 de enero, la última antes del cambio."
+
+- edicion: 2027-01-07
+  guia: actualizacion-core
+  titulo: "La próxima core update ya está anunciada"
+  texto: |
+    La core update de diciembre terminó el día 18, después de **casi 24 días de despliegue**. Y Google ya ha preanunciado otra para enero. Dice que mejora cómo evalúa el contenido, incluida su actualidad, sobre todo en preguntas largas y complejas.
+
+    Un apunte para quien siga pensando que una core dura una semana: las ocho últimas completadas han durado entre 6 y casi 24 días. Esperad a que termine antes de sacar conclusiones.
+
+    Tenéis la [cronología completa de actualizaciones](https://chuletaseo.com/actualizacion-core) al día, con fechas y duración. Y en mi web os cuento [qué haría antes de que llegue la de enero](https://emirodgar.com/google-core-update).
+  nota: "El 17 de diciembre escribiste que la core update estaba a punto de llegar ese mes. Según el panel de Google, la de diciembre ya estaba en marcha y la preanunciada es la de enero. Comprueba antes de enviar si ya ha empezado."
+
+- edicion: 2027-01-07
+  guia: eliminar-pagina-indexada-google
+  titulo: "Dejad en paz los errores 404"
+  texto: |
+    Google ha ampliado su documentación sobre los errores 404 y confirma algo que ahorra muchas horas: **son normales**. No provocan una acción manual ni perjudican al resto del sitio, y apenas gastan presupuesto de rastreo cuando Google ya los conoce.
+
+    Lo que no debéis hacer es redirigir todas las páginas borradas a la portada, porque Google lo trata como un error 404 leve. Redirigid solo si existe una página equivalente.
+
+    Os cuento cuándo ignorarlos y cuándo no en la guía para [eliminar páginas indexadas](https://chuletaseo.com/eliminar-pagina-indexada-google).
+
+- edicion: 2027-01-07
+  guia: penalizacion-seo
+  titulo: "Limpiar contenido de IA no es borrar cuatro páginas"
+  texto: |
+    Si habéis publicado contenido con IA a escala y toca limpiar, John Mueller confirma que tanto `noindex` como un 404 sacan las páginas del índice, aunque algunas tardan meses en volver a rastrearse. Su consejo es **no quedarse en lo mínimo**: además de quitar lo malo, hay que mejorar lo que se queda.
+
+    ¿Cuánto es suficiente? Google no lo dice. Marie Haynes cuenta que, en casi todas las recuperaciones en las que ha trabajado, hubo que retirar **entre el 70 % y más del 90 %** de las páginas creadas en masa. Es su experiencia con clientes, no un umbral oficial, pero da una idea de la escala.
+
+    Lo he añadido a la guía de [penalizaciones SEO](https://chuletaseo.com/penalizacion-seo).
+
+- edicion: 2027-01-07
+  guia: seo-inteligencia-artificial
+  titulo: "Cómo ordena ChatGPT sus resultados, según OpenAI"
+  texto: |
+    OpenAI cita tres factores que influyen en el orden de los resultados de búsqueda de ChatGPT: **relevancia, actualidad e intención**.
+
+    El tercero es el más interesante. Para "cómo renovar el pasaporte" encaja una guía; para "dónde solicitarlo", el formulario. Mismo tema, páginas distintas. ¿Os suena de algo? Es la intención de búsqueda de toda la vida.
+
+    Lo tenéis, junto a los requisitos de Google, en la guía de [SEO e inteligencia artificial](https://chuletaseo.com/seo-inteligencia-artificial). Y si os preguntáis [de dónde saca ChatGPT la información](https://emirodgar.com/de-donde-saca-chatgpt-la-informacion), también lo he explicado.
+
+- edicion: 2027-01-07
+  guia: seo-local
+  titulo: "Cuatro días para revisar los cambios en vuestra ficha"
+  texto: |
+    Cualquiera puede sugerir cambios en vuestro perfil de empresa de Google. Cuando os llega el aviso, **tenéis cuatro días para aceptarlos o rechazarlos**. Si no respondéis, Google puede publicarlos si otras fuentes, como vuestra propia web, los respaldan.
+
+    Y ya que entráis, revisad la categoría principal. En un estudio de Whitespark con 1,8 millones de perfiles, el 12,5 % de los que usaban una categoría específica estaba entre los diez primeros, frente al 9,2 % de los que usaban una genérica. Es una correlación, no una garantía, pero cambiarla cuesta un minuto.
+
+    Más detalles en la guía de [SEO local](https://chuletaseo.com/seo-local), y aquí tenéis [el procedimiento que recomiendo para trabajar los perfiles](https://emirodgar.com/perfiles-google-business).
+
+- edicion: 2027-01-07
+  guia: algoritmos-google
+  titulo: "Lo que aclaran las nuevas directrices de calidad"
+  texto: |
+    Google dice que la última versión de sus Quality Rater Guidelines es una actualización menor. Aun así, hay un apartado que me parece útil: las **consultas con varias condiciones**. Si alguien busca un restaurante tranquilo, de comida casera y que admita perros, un resultado debe cubrir las tres cosas para lograr una nota alta.
+
+    Otro detalle para tiendas: una ficha de producto con promesas claramente exageradas puede recibir una nota baja, aunque el producto no tenga nada de malo.
+
+    He resumido los cambios, con el apartado de cada uno, en la guía de [algoritmos de Google](https://chuletaseo.com/algoritmos-google). Sobre las fechas maquilladas, os dejo [mi criterio para actualizar contenidos](https://emirodgar.com/actualizar-fecha-modificacion-contenido).
+  nota: "El 17 de diciembre ya hablaste de estas directrices y de las fechas falsas. Por eso el bloque va por otros dos puntos."
+
+- edicion: 2027-01-07
+  guia: datos-estructurados
+  titulo: "Datos estructurados: qué merece la pena y qué no"
+  texto: |
+    Las preguntas frecuentes desplegables **dejaron de mostrarse en Google el 7 de mayo de 2026**, y el resultado de HowTo también ha desaparecido. Si ya tenéis ese marcado, no hace falta quitarlo. Si pensabais añadirlo solo por el desplegable, ya no compensa.
+
+    ¿Y para la IA? En Zúrich, Google explicó que AI Mode **no lee el marcado de la página cuando responde**: se extrae aparte y se indexa antes. También que sigue siendo más preciso que el texto para datos como el precio o el GTIN. Os lo resumí en [datos estructurados y LLM](https://emirodgar.com/datos-estructurados-seo-llm).
+
+    He publicado una guía de [datos estructurados](https://chuletaseo.com/datos-estructurados) con los tipos que siguen siendo útiles, ejemplos para copiar y cómo validarlos.
+  nota: "La guía de datos estructurados dice que no hay una fuente de Google sobre su efecto en la IA. Hay que revisarla con lo que contó Google en Zúrich."

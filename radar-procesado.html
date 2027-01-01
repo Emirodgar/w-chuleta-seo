@@ -1,0 +1,86 @@
+---
+layout: null
+permalink: /radar/procesado
+sitemap: false
+---
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+{% comment %} La página debe seguir en noindex y fuera del sitemap. {% endcomment %}
+<meta name="robots" content="noindex">
+<title>Procesado para la newsletter | ChuletaSEO</title>
+<link rel="icon" href="/favicon.ico">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,700;9..144,800&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/css/chuleta.css?v=20270101">
+<style>
+.r { width: min(760px, 100% - 40px); margin: 0 auto; padding: 44px 0 80px; }
+.r h1 { font-family: var(--serif); font-size: clamp(34px, 6vw, 48px); line-height: 1.1; letter-spacing: -.02em; }
+.r .intro { color: var(--ink-2); margin: 10px 0 0; max-width: 62ch; }
+.r h2 { margin: 48px 0 0; padding-bottom: 12px; border-bottom: 2px solid var(--ink); }
+.r .b { padding: 24px 0; border-bottom: 1px solid var(--line); }
+.r .b h3 { margin: 0 0 10px; font-size: 22px; line-height: 1.3; }
+.r .b p { margin: 0 0 12px; }
+.r .nota { font-size: 14px; background: var(--mark-soft); padding: 10px 14px; border-radius: 10px; }
+.r .ac { display: flex; flex-wrap: wrap; align-items: center; gap: 10px 18px; font-size: 14px; }
+.r .ac label { cursor: pointer; }
+.r .ac button { font-family: var(--sans); }
+.r .usado .t { opacity: .45; }
+</style>
+</head>
+<body>
+<nav class="site-nav"><div class="wrap nav-in"><a class="logo" href="/">Chuleta<span>SEO</span></a></div></nav>
+<main class="r prose">
+  <h1>Procesado</h1>
+  <p class="intro">Bloques para la newsletter sobre lo ya publicado en las guías. Al copiar se conservan la negrita y los enlaces. Las notas en amarillo no se copian.</p>
+  {% assign ediciones = site.data.procesado | group_by: "edicion" | sort: "name" | reverse %}{% for e in ediciones %}
+  <section>
+    <h2>Edición del {{ e.name | date: "%d/%m/%Y" }}</h2>
+    <p class="ac" style="margin:16px 0 0"><button class="btn btn-sm todo" type="button">Copiar los pendientes</button><span class="n" aria-live="polite"></span></p>
+    {% for b in e.items %}
+    <article class="b" data-id="{{ e.name | date: '%Y-%m-%d' }}|{{ b.titulo | escape }}">
+      <div class="t"><h3>{{ b.titulo | escape }}</h3>{{ b.texto | markdownify }}</div>
+      {% if b.nota %}<p class="nota">{{ b.nota | escape }}</p>{% endif %}
+      <p class="ac"><button class="btn ghost btn-sm copiar" type="button">Copiar</button><label><input type="checkbox"> Ya usado</label></p>
+    </article>{% endfor %}
+  </section>{% endfor %}
+</main>
+<script>
+(function () {
+  var CLAVE = 'procesado-usados', usados = {};
+  try { usados = JSON.parse(localStorage.getItem(CLAVE)) || {}; } catch (e) {}
+  function copiar(boton, bloques) {
+    var t = bloques.map(function (b) { return b.querySelector('.t'); });
+    var html = t.map(function (x) { return x.innerHTML.trim(); }).join('\n');
+    var texto = t.map(function (x) { return x.innerText.trim(); }).join('\n\n');
+    var antes = boton.dataset.t || (boton.dataset.t = boton.textContent);
+    navigator.clipboard.write([new ClipboardItem({
+      'text/html': new Blob([html], { type: 'text/html' }), 'text/plain': new Blob([texto], { type: 'text/plain' })
+    })]).then(function () { boton.textContent = 'Copiado'; }, function () { boton.textContent = 'No se ha podido copiar'; })
+      .then(function () { setTimeout(function () { boton.textContent = antes; }, 1800); });
+  }
+  document.querySelectorAll('section').forEach(function (s) {
+    var bloques = [].slice.call(s.querySelectorAll('.b')), todo = s.querySelector('.todo');
+    function pendientes() { return bloques.filter(function (b) { return !usados[b.dataset.id]; }); }
+    function pintar() {
+      bloques.forEach(function (b) { b.classList.toggle('usado', !!usados[b.dataset.id]); });
+      var n = pendientes().length; s.querySelector('.n').textContent = n + ' de ' + bloques.length + ' sin usar'; todo.disabled = !n;
+    }
+    bloques.forEach(function (b) {
+      var c = b.querySelector('input'); c.checked = !!usados[b.dataset.id];
+      c.addEventListener('change', function () {
+        if (c.checked) usados[b.dataset.id] = 1; else delete usados[b.dataset.id];
+        try { localStorage.setItem(CLAVE, JSON.stringify(usados)); } catch (e) {}
+        pintar();
+      });
+      b.querySelector('.copiar').addEventListener('click', function () { copiar(this, [b]); });
+    });
+    todo.addEventListener('click', function () { copiar(todo, pendientes()); });
+    pintar();
+  });
+})();
+</script>
+</body>
+</html>
